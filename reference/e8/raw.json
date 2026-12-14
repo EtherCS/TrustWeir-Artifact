@@ -1,0 +1,70 @@
+{
+  "rows": [
+    {
+      "admission_end_to_end_latency_ms": 140.014,
+      "deadline_seconds": 2,
+      "finalized": true,
+      "reserved_after_resolution": 0,
+      "reserved_before_timeout": 10,
+      "resolution_end_to_end_latency_ms": 136.875,
+      "resolution_gas": 45439,
+      "resolution_transactions": 1,
+      "scenario": "routed-withhold-sender"
+    },
+    {
+      "admission_end_to_end_latency_ms": 137.072,
+      "deadline_seconds": 2,
+      "finalized": true,
+      "reserved_after_resolution": 0,
+      "reserved_before_timeout": 0,
+      "resolution_end_to_end_latency_ms": 136.32,
+      "resolution_gas": 34714,
+      "resolution_transactions": 1,
+      "scenario": "routed-withhold-receiver"
+    },
+    {
+      "admission_end_to_end_latency_ms": 146.50199999999998,
+      "deadline_seconds": 2,
+      "finalized": true,
+      "reserved_after_resolution": 0,
+      "reserved_before_timeout": 10,
+      "resolution_end_to_end_latency_ms": 256.251,
+      "resolution_gas": 78588,
+      "resolution_transactions": 2,
+      "scenario": "routed-withhold-both"
+    },
+    {
+      "admission_end_to_end_latency_ms": 131.447,
+      "direct_capacity_created": 0,
+      "direct_capacity_not_created": true,
+      "finalized": true,
+      "reserved_after_resolution": 0,
+      "reserved_before_timeout": 100,
+      "resolution_end_to_end_latency_ms": 144.79600000000002,
+      "resolution_gas": 43629,
+      "root_total_after_resolution": 100,
+      "scenario": "seed-sender-timeout"
+    },
+    {
+      "admission_end_to_end_latency_ms": 146.91899999999998,
+      "available_after_resolution": 100,
+      "available_before_timeout": 100,
+      "capacity_preserved": true,
+      "finalized": true,
+      "resolution_end_to_end_latency_ms": 146.93800000000002,
+      "resolution_gas": 34714,
+      "root_available_after_resolution": 100,
+      "root_available_before_timeout": 100,
+      "scenario": "seed-receiver-timeout-after-success"
+    },
+    {
+      "finalized": true,
+      "gas_per_role_resolution": 15390.375,
+      "receipts": 4,
+      "resolution_end_to_end_latency_ms": 141.476,
+      "resolution_gas": 123123,
+      "role_resolutions": 8,
+      "scenario": "bounded-batch-role-timeout"
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+# Keep frozen data and reference checksums identical across platforms.
+* text=auto eol=lf
+*.csv -text whitespace=cr-at-eol
+*.json -text

@@ -1,0 +1,136 @@
+{
+  "schema": "reagent-owner-interaction-data-quality/v1",
+  "policy": {
+    "excluded_addresses": [
+      "0x0000000000000000000000000000000000000000",
+      "0x000000000000000000000000000000000000dead",
+      "0x8004a169fb4a3325136eb29fa0ceb6d2e539a432",
+      "0x8004baa17c55a88189ae136b182e5fda19de9b63"
+    ],
+    "failed_or_reverted_transactions": "excluded",
+    "unknown_execution_status": "retained_and_counted",
+    "self_loops": "excluded",
+    "zero_negative_or_invalid_values": "excluded"
+  },
+  "summary": {
+    "input": {
+      "transactions": 491079,
+      "value_wei": 11323870495612749502069
+    },
+    "owner_to_owner_candidates": {
+      "transactions": 34507,
+      "value_wei": 173399843595478258089
+    },
+    "retained": {
+      "transactions": 12527,
+      "value_wei": 169293858382253396166
+    },
+    "excluded": {
+      "transactions": 478552,
+      "value_wei": 11154576637230496105903
+    },
+    "retained_with_unknown_execution_status": 0
+  },
+  "filter_stages": [
+    {
+      "filter": "valid_endpoints",
+      "exclusion_reason": "invalid_endpoint",
+      "before": {
+        "transactions": 491079,
+        "value_wei": 11323870495612749502069
+      },
+      "removed": {
+        "transactions": 0,
+        "value_wei": 0
+      },
+      "after": {
+        "transactions": 491079,
+        "value_wei": 11323870495612749502069
+      }
+    },
+    {
+      "filter": "active_market_addresses",
+      "exclusion_reason": "excluded_address",
+      "before": {
+        "transactions": 491079,
+        "value_wei": 11323870495612749502069
+      },
+      "removed": {
+        "transactions": 33520,
+        "value_wei": 2207777666049256880
+      },
+      "after": {
+        "transactions": 457559,
+        "value_wei": 11321662717946700245189
+      }
+    },
+    {
+      "filter": "owner_to_owner",
+      "exclusion_reason": "non_owner_endpoint",
+      "before": {
+        "transactions": 457559,
+        "value_wei": 11321662717946700245189
+      },
+      "removed": {
+        "transactions": 423052,
+        "value_wei": 11148262874351221987100
+      },
+      "after": {
+        "transactions": 34507,
+        "value_wei": 173399843595478258089
+      }
+    },
+    {
+      "filter": "successful_transactions",
+      "exclusion_reason": "failed_or_reverted",
+      "before": {
+        "transactions": 34507,
+        "value_wei": 173399843595478258089
+      },
+      "removed": {
+        "transactions": 217,
+        "value_wei": 3596427313681586
+      },
+      "after": {
+        "transactions": 34290,
+        "value_wei": 173396247168164576503
+      }
+    },
+    {
+      "filter": "distinct_endpoints",
+      "exclusion_reason": "self_loop",
+      "before": {
+        "transactions": 34290,
+        "value_wei": 173396247168164576503
+      },
+      "removed": {
+        "transactions": 18598,
+        "value_wei": 4102388785911180337
+      },
+      "after": {
+        "transactions": 15692,
+        "value_wei": 169293858382253396166
+      }
+    },
+    {
+      "filter": "positive_value",
+      "exclusion_reason": "zero_negative_or_invalid_value",
+      "before": {
+        "transactions": 15692,
+        "value_wei": 169293858382253396166
+      },
+      "removed": {
+        "transactions": 3165,
+        "value_wei": 0
+      },
+      "after": {
+        "transactions": 12527,
+        "value_wei": 169293858382253396166
+      }
+    }
+  ],
+  "graph": {
+    "vertices": 1055,
+    "directed_edges": 1628
+  }
+}

@@ -1,0 +1,8 @@
+allowance_state,amount,amount_unit,balance_state,baseline_group,calldata_bytes,end_to_end_latency_ms,gas_used,operation,revert_cause,status,variant,wasted_gas
+not-applicable,1,wei,pre-funded EOA,native_transfer,0,152.01899999999998,21000,transfer_native,,True,eoa-transfer,0
+not-applicable,10,token-units,zero recipient balance,erc20_transfer,68,132.576,51029,transfer_asset,,True,transfer-zero-balance,0
+not-applicable,10,token-units,nonzero recipient balance,erc20_transfer,68,137.97899999999998,33929,transfer_asset,,True,transfer-nonzero-balance,0
+unlimited allowance,10,token-units,zero recipient balance,erc20_transfer_from,100,128.458,53682,transfer_from_asset,,True,transferFrom-zero-balance-unlimited-allowance,0
+finite nonzero allowance,10,token-units,nonzero recipient balance,erc20_transfer_from,100,122.14500000000001,41574,transfer_from_asset,,True,transferFrom-nonzero-balance-decrementing-allowance,0
+unlimited escrow allowance,10,token-units,zero recipient balance,escrow_payment,100,148.74499999999998,155326,escrow_pay,,True,deadline-receipt-payment,0
+unchanged,10,token-units,unchanged,escrow_payment,36,149.922,49332,escrow_finalize,,True,deadline-receipt-finalization,0

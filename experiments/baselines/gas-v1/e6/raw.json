@@ -1,0 +1,2109 @@
+{
+  "operations": {
+    "deployment": {
+      "gas_used": 3313845
+    },
+    "join": {
+      "calldata_bytes": 100,
+      "end_to_end_latency_ms": 67.911,
+      "gas_used": 254332,
+      "status": true,
+      "wasted_gas": 0
+    },
+    "oversized_route_rejection": {
+      "calldata_bytes": 3076,
+      "end_to_end_latency_ms": 77.296,
+      "gas_used": 55180,
+      "status": false,
+      "wasted_gas": 55180
+    },
+    "receiver_feedback_negative": {
+      "calldata_bytes": 100,
+      "end_to_end_latency_ms": 68.31099999999999,
+      "gas_used": 56329,
+      "status": true,
+      "wasted_gas": 0
+    },
+    "receiver_feedback_neutral": {
+      "calldata_bytes": 100,
+      "end_to_end_latency_ms": 69.604,
+      "gas_used": 40850,
+      "status": true,
+      "wasted_gas": 0
+    },
+    "receiver_feedback_positive": {
+      "calldata_bytes": 100,
+      "end_to_end_latency_ms": 67.30999999999999,
+      "gas_used": 40838,
+      "status": true,
+      "wasted_gas": 0
+    },
+    "register": {
+      "calldata_bytes": 100,
+      "end_to_end_latency_ms": 68.15599999999999,
+      "gas_used": 99964,
+      "status": true,
+      "wasted_gas": 0
+    },
+    "sender_feedback_negative": {
+      "calldata_bytes": 100,
+      "end_to_end_latency_ms": 68.868,
+      "gas_used": 61172,
+      "status": true,
+      "wasted_gas": 0
+    },
+    "sender_feedback_neutral": {
+      "calldata_bytes": 100,
+      "end_to_end_latency_ms": 69.22,
+      "gas_used": 62788,
+      "status": true,
+      "wasted_gas": 0
+    },
+    "sender_feedback_positive": {
+      "calldata_bytes": 100,
+      "end_to_end_latency_ms": 67.997,
+      "gas_used": 75482,
+      "status": true,
+      "wasted_gas": 0
+    },
+    "timeout_resolution": {
+      "calldata_bytes": 36,
+      "end_to_end_latency_ms": 68.72699999999999,
+      "gas_used": 60635,
+      "status": true,
+      "wasted_gas": 0
+    },
+    "withdrawal_finalization": {
+      "calldata_bytes": 36,
+      "end_to_end_latency_ms": 67.677,
+      "gas_used": 100893,
+      "status": true,
+      "wasted_gas": 0
+    },
+    "withdrawal_request": {
+      "calldata_bytes": 100,
+      "end_to_end_latency_ms": 68.68299999999999,
+      "gas_used": 174289,
+      "status": true,
+      "wasted_gas": 0
+    }
+  },
+  "route_rows": [
+    {
+      "aggregation": "canonical",
+      "calldata_bytes": 772,
+      "case": "hop-scaling",
+      "edge_occurrences": 1,
+      "end_to_end_latency_ms": 71.504,
+      "gas_profile": {
+        "checkpoints": {
+          "gas_after_admission_event": 9716552,
+          "gas_after_edge_updates": 9735308,
+          "gas_after_headers": 9961325,
+          "gas_after_receipt": 9838424,
+          "gas_after_route_validation": 9955461,
+          "gas_after_token_transfer": 9719478,
+          "gas_start": 9969595
+        },
+        "phase_gas": {
+          "admission_event": 2926,
+          "edge_updates_and_receipt_loads": 103116,
+          "headers": 8270,
+          "receipt_storage": 117037,
+          "route_validation": 5864,
+          "token_transfer": 15830
+        },
+        "profile_event_excluded": true,
+        "transaction_id": 2
+      },
+      "gas_used": 278071,
+      "hops_per_path": 1,
+      "path_count": 1,
+      "profile_gas_used": 281097,
+      "profile_status": true,
+      "revert_cause": null,
+      "status": true,
+      "unique_edges": 1
+    },
+    {
+      "aggregation": "canonical",
+      "calldata_bytes": 1636,
+      "case": "hop-scaling",
+      "edge_occurrences": 4,
+      "end_to_end_latency_ms": 66.841,
+      "gas_profile": {
+        "checkpoints": {
+          "gas_after_admission_event": 9697691,
+          "gas_after_edge_updates": 9716447,
+          "gas_after_headers": 9953477,
+          "gas_after_receipt": 9819563,
+          "gas_after_route_validation": 9936600,
+          "gas_after_token_transfer": 9700617,
+          "gas_start": 9965851
+        },
+        "phase_gas": {
+          "admission_event": 2926,
+          "edge_updates_and_receipt_loads": 103116,
+          "headers": 12374,
+          "receipt_storage": 117037,
+          "route_validation": 16877,
+          "token_transfer": 15830
+        },
+        "profile_event_excluded": true,
+        "transaction_id": 4
+      },
+      "gas_used": 296932,
+      "hops_per_path": 1,
+      "path_count": 4,
+      "profile_gas_used": 299958,
+      "profile_status": true,
+      "revert_cause": null,
+      "status": true,
+      "unique_edges": 1
+    },
+    {
+      "aggregation": "canonical",
+      "calldata_bytes": 2788,
+      "case": "hop-scaling",
+      "edge_occurrences": 8,
+      "end_to_end_latency_ms": 70.05699999999999,
+      "gas_profile": {
+        "checkpoints": {
+          "gas_after_admission_event": 9672555,
+          "gas_after_edge_updates": 9691311,
+          "gas_after_headers": 9943025,
+          "gas_after_receipt": 9794427,
+          "gas_after_route_validation": 9911464,
+          "gas_after_token_transfer": 9675481,
+          "gas_start": 9960871
+        },
+        "phase_gas": {
+          "admission_event": 2926,
+          "edge_updates_and_receipt_loads": 103116,
+          "headers": 17846,
+          "receipt_storage": 117037,
+          "route_validation": 31561,
+          "token_transfer": 15830
+        },
+        "profile_event_excluded": true,
+        "transaction_id": 6
+      },
+      "gas_used": 322068,
+      "hops_per_path": 1,
+      "path_count": 8,
+      "profile_gas_used": 325094,
+      "profile_status": true,
+      "revert_cause": null,
+      "status": true,
+      "unique_edges": 1
+    },
+    {
+      "aggregation": "canonical",
+      "calldata_bytes": 964,
+      "case": "hop-scaling",
+      "edge_occurrences": 2,
+      "end_to_end_latency_ms": 67.17099999999999,
+      "gas_profile": {
+        "checkpoints": {
+          "gas_after_admission_event": 9629251,
+          "gas_after_edge_updates": 9648008,
+          "gas_after_headers": 9960473,
+          "gas_after_receipt": 9832019,
+          "gas_after_route_validation": 9949056,
+          "gas_after_token_transfer": 9632178,
+          "gas_start": 9968743
+        },
+        "phase_gas": {
+          "admission_event": 2927,
+          "edge_updates_and_receipt_loads": 184011,
+          "headers": 8270,
+          "receipt_storage": 117037,
+          "route_validation": 11417,
+          "token_transfer": 15830
+        },
+        "profile_event_excluded": true,
+        "transaction_id": 8
+      },
+      "gas_used": 365372,
+      "hops_per_path": 2,
+      "path_count": 1,
+      "profile_gas_used": 368398,
+      "profile_status": true,
+      "revert_cause": null,
+      "status": true,
+      "unique_edges": 2
+    },
+    {
+      "aggregation": "canonical",
+      "calldata_bytes": 2692,
+      "case": "hop-scaling",
+      "edge_occurrences": 8,
+      "end_to_end_latency_ms": 69.339,
+      "gas_profile": {
+        "checkpoints": {
+          "gas_after_admission_event": 9100898,
+          "gas_after_edge_updates": 9119655,
+          "gas_after_headers": 9948821,
+          "gas_after_receipt": 9789043,
+          "gas_after_route_validation": 9906081,
+          "gas_after_token_transfer": 9103825,
+          "gas_start": 9961195
+        },
+        "phase_gas": {
+          "admission_event": 2927,
+          "edge_updates_and_receipt_loads": 669388,
+          "headers": 12374,
+          "receipt_storage": 117038,
+          "route_validation": 42740,
+          "token_transfer": 15830
+        },
+        "profile_event_excluded": true,
+        "transaction_id": 10
+      },
+      "gas_used": 893725,
+      "hops_per_path": 2,
+      "path_count": 4,
+      "profile_gas_used": 896752,
+      "profile_status": true,
+      "revert_cause": null,
+      "status": true,
+      "unique_edges": 8
+    },
+    {
+      "aggregation": "canonical",
+      "calldata_bytes": 4996,
+      "case": "hop-scaling",
+      "edge_occurrences": 16,
+      "end_to_end_latency_ms": 172.79,
+      "gas_profile": {
+        "checkpoints": {
+          "gas_after_admission_event": 8396402,
+          "gas_after_edge_updates": 8415160,
+          "gas_after_headers": 9933269,
+          "gas_after_receipt": 9731726,
+          "gas_after_route_validation": 9848764,
+          "gas_after_token_transfer": 8399330,
+          "gas_start": 9951115
+        },
+        "phase_gas": {
+          "admission_event": 2928,
+          "edge_updates_and_receipt_loads": 1316566,
+          "headers": 17846,
+          "receipt_storage": 117038,
+          "route_validation": 84505,
+          "token_transfer": 15830
+        },
+        "profile_event_excluded": true,
+        "transaction_id": 12
+      },
+      "gas_used": 1598221,
+      "hops_per_path": 2,
+      "path_count": 8,
+      "profile_gas_used": 1601248,
+      "profile_status": true,
+      "revert_cause": null,
+      "status": true,
+      "unique_edges": 16
+    },
+    {
+      "aggregation": "canonical",
+      "calldata_bytes": 1348,
+      "case": "hop-scaling",
+      "edge_occurrences": 4,
+      "end_to_end_latency_ms": 68.152,
+      "gas_profile": {
+        "checkpoints": {
+          "gas_after_admission_event": 9454685,
+          "gas_after_edge_updates": 9473442,
+          "gas_after_headers": 9958805,
+          "gas_after_receipt": 9819244,
+          "gas_after_route_validation": 9936282,
+          "gas_after_token_transfer": 9457611,
+          "gas_start": 9967075
+        },
+        "phase_gas": {
+          "admission_event": 2926,
+          "edge_updates_and_receipt_loads": 345802,
+          "headers": 8270,
+          "receipt_storage": 117038,
+          "route_validation": 22523,
+          "token_transfer": 15831
+        },
+        "profile_event_excluded": true,
+        "transaction_id": 14
+      },
+      "gas_used": 539938,
+      "hops_per_path": 4,
+      "path_count": 1,
+      "profile_gas_used": 542964,
+      "profile_status": true,
+      "revert_cause": null,
+      "status": true,
+      "unique_edges": 4
+    },
+    {
+      "aggregation": "canonical",
+      "calldata_bytes": 4228,
+      "case": "hop-scaling",
+      "edge_occurrences": 16,
+      "end_to_end_latency_ms": 70.18599999999999,
+      "gas_profile": {
+        "checkpoints": {
+          "gas_after_admission_event": 8402562,
+          "gas_after_edge_updates": 8421320,
+          "gas_after_headers": 9942089,
+          "gas_after_receipt": 9737886,
+          "gas_after_route_validation": 9854924,
+          "gas_after_token_transfer": 8405490,
+          "gas_start": 9954463
+        },
+        "phase_gas": {
+          "admission_event": 2928,
+          "edge_updates_and_receipt_loads": 1316566,
+          "headers": 12374,
+          "receipt_storage": 117038,
+          "route_validation": 87165,
+          "token_transfer": 15830
+        },
+        "profile_event_excluded": true,
+        "transaction_id": 16
+      },
+      "gas_used": 1592061,
+      "hops_per_path": 4,
+      "path_count": 4,
+      "profile_gas_used": 1595088,
+      "profile_status": true,
+      "revert_cause": null,
+      "status": true,
+      "unique_edges": 16
+    },
+    {
+      "aggregation": "canonical",
+      "calldata_bytes": 8068,
+      "case": "hop-scaling",
+      "edge_occurrences": 32,
+      "end_to_end_latency_ms": 72.448,
+      "gas_profile": {
+        "checkpoints": {
+          "gas_after_admission_event": 6999801,
+          "gas_after_edge_updates": 7018561,
+          "gas_after_headers": 9919901,
+          "gas_after_receipt": 9629507,
+          "gas_after_route_validation": 9746546,
+          "gas_after_token_transfer": 7002730,
+          "gas_start": 9937747
+        },
+        "phase_gas": {
+          "admission_event": 2929,
+          "edge_updates_and_receipt_loads": 2610946,
+          "headers": 17846,
+          "receipt_storage": 117039,
+          "route_validation": 173355,
+          "token_transfer": 15831
+        },
+        "profile_event_excluded": true,
+        "transaction_id": 18
+      },
+      "gas_used": 2994822,
+      "hops_per_path": 4,
+      "path_count": 8,
+      "profile_gas_used": 2997850,
+      "profile_status": true,
+      "revert_cause": null,
+      "status": true,
+      "unique_edges": 32
+    },
+    {
+      "aggregation": "canonical",
+      "calldata_bytes": 2116,
+      "case": "hop-scaling",
+      "edge_occurrences": 8,
+      "end_to_end_latency_ms": 68.843,
+      "gas_profile": {
+        "checkpoints": {
+          "gas_after_admission_event": 9105515,
+          "gas_after_edge_updates": 9124272,
+          "gas_after_headers": 9955433,
+          "gas_after_receipt": 9793660,
+          "gas_after_route_validation": 9910698,
+          "gas_after_token_transfer": 9108442,
+          "gas_start": 9963703
+        },
+        "phase_gas": {
+          "admission_event": 2927,
+          "edge_updates_and_receipt_loads": 669388,
+          "headers": 8270,
+          "receipt_storage": 117038,
+          "route_validation": 44735,
+          "token_transfer": 15830
+        },
+        "profile_event_excluded": true,
+        "transaction_id": 20
+      },
+      "gas_used": 889108,
+      "hops_per_path": 8,
+      "path_count": 1,
+      "profile_gas_used": 892135,
+      "profile_status": true,
+      "revert_cause": null,
+      "status": true,
+      "unique_edges": 8
+    },
+    {
+      "aggregation": "canonical",
+      "calldata_bytes": 7300,
+      "case": "hop-scaling",
+      "edge_occurrences": 32,
+      "end_to_end_latency_ms": 69.91,
+      "gas_profile": {
+        "checkpoints": {
+          "gas_after_admission_event": 7005913,
+          "gas_after_edge_updates": 7024673,
+          "gas_after_headers": 9928673,
+          "gas_after_receipt": 9635619,
+          "gas_after_route_validation": 9752658,
+          "gas_after_token_transfer": 7008842,
+          "gas_start": 9941047
+        },
+        "phase_gas": {
+          "admission_event": 2929,
+          "edge_updates_and_receipt_loads": 2610946,
+          "headers": 12374,
+          "receipt_storage": 117039,
+          "route_validation": 176015,
+          "token_transfer": 15831
+        },
+        "profile_event_excluded": true,
+        "transaction_id": 22
+      },
+      "gas_used": 2988710,
+      "hops_per_path": 8,
+      "path_count": 4,
+      "profile_gas_used": 2991738,
+      "profile_status": true,
+      "revert_cause": null,
+      "status": true,
+      "unique_edges": 32
+    },
+    {
+      "aggregation": "canonical",
+      "calldata_bytes": 14212,
+      "case": "hop-scaling",
+      "edge_occurrences": 64,
+      "end_to_end_latency_ms": 71.333,
+      "gas_profile": {
+        "checkpoints": {
+          "gas_after_admission_event": 4206299,
+          "gas_after_edge_updates": 4225061,
+          "gas_after_headers": 9892973,
+          "gas_after_receipt": 9424875,
+          "gas_after_route_validation": 9541914,
+          "gas_after_token_transfer": 4209230,
+          "gas_start": 9910819
+        },
+        "phase_gas": {
+          "admission_event": 2931,
+          "edge_updates_and_receipt_loads": 5199814,
+          "headers": 17846,
+          "receipt_storage": 117039,
+          "route_validation": 351059,
+          "token_transfer": 15831
+        },
+        "profile_event_excluded": true,
+        "transaction_id": 24
+      },
+      "gas_used": 5788324,
+      "hops_per_path": 8,
+      "path_count": 8,
+      "profile_gas_used": 5791356,
+      "profile_status": true,
+      "revert_cause": null,
+      "status": true,
+      "unique_edges": 64
+    },
+    {
+      "aggregation": "canonical",
+      "calldata_bytes": 1348,
+      "case": "unique",
+      "edge_occurrences": 4,
+      "end_to_end_latency_ms": 68.896,
+      "gas_profile": {
+        "checkpoints": {
+          "gas_after_admission_event": 9454685,
+          "gas_after_edge_updates": 9473442,
+          "gas_after_headers": 9958805,
+          "gas_after_receipt": 9819244,
+          "gas_after_route_validation": 9936282,
+          "gas_after_token_transfer": 9457611,
+          "gas_start": 9967075
+        },
+        "phase_gas": {
+          "admission_event": 2926,
+          "edge_updates_and_receipt_loads": 345802,
+          "headers": 8270,
+          "receipt_storage": 117038,
+          "route_validation": 22523,
+          "token_transfer": 15831
+        },
+        "profile_event_excluded": true,
+        "transaction_id": 26
+      },
+      "gas_used": 539938,
+      "hops_per_path": 4,
+      "path_count": 1,
+      "profile_gas_used": 542964,
+      "profile_status": true,
+      "revert_cause": null,
+      "status": true,
+      "unique_edges": 4
+    },
+    {
+      "aggregation": "canonical",
+      "calldata_bytes": 1348,
+      "case": "overlap",
+      "edge_occurrences": 4,
+      "end_to_end_latency_ms": 68.465,
+      "gas_profile": {
+        "checkpoints": {
+          "gas_after_admission_event": 9454685,
+          "gas_after_edge_updates": 9473442,
+          "gas_after_headers": 9958805,
+          "gas_after_receipt": 9819244,
+          "gas_after_route_validation": 9936282,
+          "gas_after_token_transfer": 9457611,
+          "gas_start": 9967075
+        },
+        "phase_gas": {
+          "admission_event": 2926,
+          "edge_updates_and_receipt_loads": 345802,
+          "headers": 8270,
+          "receipt_storage": 117038,
+          "route_validation": 22523,
+          "token_transfer": 15831
+        },
+        "profile_event_excluded": true,
+        "transaction_id": 28
+      },
+      "gas_used": 539938,
+      "hops_per_path": 4,
+      "path_count": 1,
+      "profile_gas_used": 542964,
+      "profile_status": true,
+      "revert_cause": null,
+      "status": true,
+      "unique_edges": 4
+    },
+    {
+      "aggregation": "canonical",
+      "calldata_bytes": 2308,
+      "case": "unique",
+      "edge_occurrences": 8,
+      "end_to_end_latency_ms": 68.79100000000001,
+      "gas_profile": {
+        "checkpoints": {
+          "gas_after_admission_event": 9103984,
+          "gas_after_edge_updates": 9122741,
+          "gas_after_headers": 9953237,
+          "gas_after_receipt": 9792129,
+          "gas_after_route_validation": 9909167,
+          "gas_after_token_transfer": 9106911,
+          "gas_start": 9962875
+        },
+        "phase_gas": {
+          "admission_event": 2927,
+          "edge_updates_and_receipt_loads": 669388,
+          "headers": 9638,
+          "receipt_storage": 117038,
+          "route_validation": 44070,
+          "token_transfer": 15830
+        },
+        "profile_event_excluded": true,
+        "transaction_id": 30
+      },
+      "gas_used": 890639,
+      "hops_per_path": 4,
+      "path_count": 2,
+      "profile_gas_used": 893666,
+      "profile_status": true,
+      "revert_cause": null,
+      "status": true,
+      "unique_edges": 8
+    },
+    {
+      "aggregation": "canonical",
+      "calldata_bytes": 1924,
+      "case": "overlap",
+      "edge_occurrences": 8,
+      "end_to_end_latency_ms": 68.729,
+      "gas_profile": {
+        "checkpoints": {
+          "gas_after_admission_event": 9439986,
+          "gas_after_edge_updates": 9458743,
+          "gas_after_headers": 9954941,
+          "gas_after_receipt": 9804545,
+          "gas_after_route_validation": 9921583,
+          "gas_after_token_transfer": 9442912,
+          "gas_start": 9964579
+        },
+        "phase_gas": {
+          "admission_event": 2926,
+          "edge_updates_and_receipt_loads": 345802,
+          "headers": 9638,
+          "receipt_storage": 117038,
+          "route_validation": 33358,
+          "token_transfer": 15831
+        },
+        "profile_event_excluded": true,
+        "transaction_id": 32
+      },
+      "gas_used": 554637,
+      "hops_per_path": 4,
+      "path_count": 2,
+      "profile_gas_used": 557663,
+      "profile_status": true,
+      "revert_cause": null,
+      "status": true,
+      "unique_edges": 4
+    },
+    {
+      "aggregation": "canonical",
+      "calldata_bytes": 4228,
+      "case": "unique",
+      "edge_occurrences": 16,
+      "end_to_end_latency_ms": 106.364,
+      "gas_profile": {
+        "checkpoints": {
+          "gas_after_admission_event": 8402562,
+          "gas_after_edge_updates": 8421320,
+          "gas_after_headers": 9942089,
+          "gas_after_receipt": 9737886,
+          "gas_after_route_validation": 9854924,
+          "gas_after_token_transfer": 8405490,
+          "gas_start": 9954463
+        },
+        "phase_gas": {
+          "admission_event": 2928,
+          "edge_updates_and_receipt_loads": 1316566,
+          "headers": 12374,
+          "receipt_storage": 117038,
+          "route_validation": 87165,
+          "token_transfer": 15830
+        },
+        "profile_event_excluded": true,
+        "transaction_id": 34
+      },
+      "gas_used": 1592061,
+      "hops_per_path": 4,
+      "path_count": 4,
+      "profile_gas_used": 1595088,
+      "profile_status": true,
+      "revert_cause": null,
+      "status": true,
+      "unique_edges": 16
+    },
+    {
+      "aggregation": "canonical",
+      "calldata_bytes": 3076,
+      "case": "overlap",
+      "edge_occurrences": 16,
+      "end_to_end_latency_ms": 82.039,
+      "gas_profile": {
+        "checkpoints": {
+          "gas_after_admission_event": 9410552,
+          "gas_after_edge_updates": 9429309,
+          "gas_after_headers": 9947177,
+          "gas_after_receipt": 9775111,
+          "gas_after_route_validation": 9892149,
+          "gas_after_token_transfer": 9413478,
+          "gas_start": 9959551
+        },
+        "phase_gas": {
+          "admission_event": 2926,
+          "edge_updates_and_receipt_loads": 345802,
+          "headers": 12374,
+          "receipt_storage": 117038,
+          "route_validation": 55028,
+          "token_transfer": 15831
+        },
+        "profile_event_excluded": true,
+        "transaction_id": 36
+      },
+      "gas_used": 584071,
+      "hops_per_path": 4,
+      "path_count": 4,
+      "profile_gas_used": 587097,
+      "profile_status": true,
+      "revert_cause": null,
+      "status": true,
+      "unique_edges": 4
+    },
+    {
+      "aggregation": "canonical",
+      "calldata_bytes": 8068,
+      "case": "unique",
+      "edge_occurrences": 32,
+      "end_to_end_latency_ms": 70.715,
+      "gas_profile": {
+        "checkpoints": {
+          "gas_after_admission_event": 6999801,
+          "gas_after_edge_updates": 7018561,
+          "gas_after_headers": 9919901,
+          "gas_after_receipt": 9629507,
+          "gas_after_route_validation": 9746546,
+          "gas_after_token_transfer": 7002730,
+          "gas_start": 9937747
+        },
+        "phase_gas": {
+          "admission_event": 2929,
+          "edge_updates_and_receipt_loads": 2610946,
+          "headers": 17846,
+          "receipt_storage": 117039,
+          "route_validation": 173355,
+          "token_transfer": 15831
+        },
+        "profile_event_excluded": true,
+        "transaction_id": 38
+      },
+      "gas_used": 2994822,
+      "hops_per_path": 4,
+      "path_count": 8,
+      "profile_gas_used": 2997850,
+      "profile_status": true,
+      "revert_cause": null,
+      "status": true,
+      "unique_edges": 32
+    },
+    {
+      "aggregation": "canonical",
+      "calldata_bytes": 5380,
+      "case": "overlap",
+      "edge_occurrences": 32,
+      "end_to_end_latency_ms": 68.522,
+      "gas_profile": {
+        "checkpoints": {
+          "gas_after_admission_event": 9351792,
+          "gas_after_edge_updates": 9370549,
+          "gas_after_headers": 9931757,
+          "gas_after_receipt": 9716351,
+          "gas_after_route_validation": 9833389,
+          "gas_after_token_transfer": 9354718,
+          "gas_start": 9949603
+        },
+        "phase_gas": {
+          "admission_event": 2926,
+          "edge_updates_and_receipt_loads": 345802,
+          "headers": 17846,
+          "receipt_storage": 117038,
+          "route_validation": 98368,
+          "token_transfer": 15831
+        },
+        "profile_event_excluded": true,
+        "transaction_id": 40
+      },
+      "gas_used": 642831,
+      "hops_per_path": 4,
+      "path_count": 8,
+      "profile_gas_used": 645857,
+      "profile_status": true,
+      "revert_cause": null,
+      "status": true,
+      "unique_edges": 4
+    },
+    {
+      "aggregation": "canonical",
+      "calldata_bytes": 2116,
+      "case": "unique",
+      "edge_occurrences": 8,
+      "end_to_end_latency_ms": 67.966,
+      "gas_profile": {
+        "checkpoints": {
+          "gas_after_admission_event": 9105515,
+          "gas_after_edge_updates": 9124272,
+          "gas_after_headers": 9955433,
+          "gas_after_receipt": 9793660,
+          "gas_after_route_validation": 9910698,
+          "gas_after_token_transfer": 9108442,
+          "gas_start": 9963703
+        },
+        "phase_gas": {
+          "admission_event": 2927,
+          "edge_updates_and_receipt_loads": 669388,
+          "headers": 8270,
+          "receipt_storage": 117038,
+          "route_validation": 44735,
+          "token_transfer": 15830
+        },
+        "profile_event_excluded": true,
+        "transaction_id": 42
+      },
+      "gas_used": 889108,
+      "hops_per_path": 8,
+      "path_count": 1,
+      "profile_gas_used": 892135,
+      "profile_status": true,
+      "revert_cause": null,
+      "status": true,
+      "unique_edges": 8
+    },
+    {
+      "aggregation": "canonical",
+      "calldata_bytes": 2116,
+      "case": "overlap",
+      "edge_occurrences": 8,
+      "end_to_end_latency_ms": 69.00399999999999,
+      "gas_profile": {
+        "checkpoints": {
+          "gas_after_admission_event": 9105335,
+          "gas_after_edge_updates": 9124092,
+          "gas_after_headers": 9955253,
+          "gas_after_receipt": 9793480,
+          "gas_after_route_validation": 9910518,
+          "gas_after_token_transfer": 9108262,
+          "gas_start": 9963523
+        },
+        "phase_gas": {
+          "admission_event": 2927,
+          "edge_updates_and_receipt_loads": 669388,
+          "headers": 8270,
+          "receipt_storage": 117038,
+          "route_validation": 44735,
+          "token_transfer": 15830
+        },
+        "profile_event_excluded": true,
+        "transaction_id": 44
+      },
+      "gas_used": 889288,
+      "hops_per_path": 8,
+      "path_count": 1,
+      "profile_gas_used": 892315,
+      "profile_status": true,
+      "revert_cause": null,
+      "status": true,
+      "unique_edges": 8
+    },
+    {
+      "aggregation": "canonical",
+      "calldata_bytes": 3844,
+      "case": "unique",
+      "edge_occurrences": 16,
+      "end_to_end_latency_ms": 70.312,
+      "gas_profile": {
+        "checkpoints": {
+          "gas_after_admission_event": 8405036,
+          "gas_after_edge_updates": 8423794,
+          "gas_after_headers": 9945893,
+          "gas_after_receipt": 9740360,
+          "gas_after_route_validation": 9857398,
+          "gas_after_token_transfer": 8407964,
+          "gas_start": 9955531
+        },
+        "phase_gas": {
+          "admission_event": 2928,
+          "edge_updates_and_receipt_loads": 1316566,
+          "headers": 9638,
+          "receipt_storage": 117038,
+          "route_validation": 88495,
+          "token_transfer": 15830
+        },
+        "profile_event_excluded": true,
+        "transaction_id": 46
+      },
+      "gas_used": 1589587,
+      "hops_per_path": 8,
+      "path_count": 2,
+      "profile_gas_used": 1592614,
+      "profile_status": true,
+      "revert_cause": null,
+      "status": true,
+      "unique_edges": 16
+    },
+    {
+      "aggregation": "canonical",
+      "calldata_bytes": 3076,
+      "case": "overlap",
+      "edge_occurrences": 16,
+      "end_to_end_latency_ms": 91.268,
+      "gas_profile": {
+        "checkpoints": {
+          "gas_after_admission_event": 9079152,
+          "gas_after_edge_updates": 9097909,
+          "gas_after_headers": 9949457,
+          "gas_after_receipt": 9767297,
+          "gas_after_route_validation": 9884335,
+          "gas_after_token_transfer": 9082079,
+          "gas_start": 9959095
+        },
+        "phase_gas": {
+          "admission_event": 2927,
+          "edge_updates_and_receipt_loads": 669388,
+          "headers": 9638,
+          "receipt_storage": 117038,
+          "route_validation": 65122,
+          "token_transfer": 15830
+        },
+        "profile_event_excluded": true,
+        "transaction_id": 48
+      },
+      "gas_used": 915471,
+      "hops_per_path": 8,
+      "path_count": 2,
+      "profile_gas_used": 918498,
+      "profile_status": true,
+      "revert_cause": null,
+      "status": true,
+      "unique_edges": 8
+    },
+    {
+      "aggregation": "canonical",
+      "calldata_bytes": 7300,
+      "case": "unique",
+      "edge_occurrences": 32,
+      "end_to_end_latency_ms": 70.04,
+      "gas_profile": {
+        "checkpoints": {
+          "gas_after_admission_event": 7004689,
+          "gas_after_edge_updates": 7023449,
+          "gas_after_headers": 9927449,
+          "gas_after_receipt": 9634395,
+          "gas_after_route_validation": 9751434,
+          "gas_after_token_transfer": 7007618,
+          "gas_start": 9939823
+        },
+        "phase_gas": {
+          "admission_event": 2929,
+          "edge_updates_and_receipt_loads": 2610946,
+          "headers": 12374,
+          "receipt_storage": 117039,
+          "route_validation": 176015,
+          "token_transfer": 15831
+        },
+        "profile_event_excluded": true,
+        "transaction_id": 50
+      },
+      "gas_used": 2989934,
+      "hops_per_path": 8,
+      "path_count": 4,
+      "profile_gas_used": 2992962,
+      "profile_status": true,
+      "revert_cause": null,
+      "status": true,
+      "unique_edges": 32
+    },
+    {
+      "aggregation": "canonical",
+      "calldata_bytes": 4996,
+      "case": "overlap",
+      "edge_occurrences": 32,
+      "end_to_end_latency_ms": 68.378,
+      "gas_profile": {
+        "checkpoints": {
+          "gas_after_admission_event": 9027062,
+          "gas_after_edge_updates": 9045819,
+          "gas_after_headers": 9938141,
+          "gas_after_receipt": 9715207,
+          "gas_after_route_validation": 9832245,
+          "gas_after_token_transfer": 9029989,
+          "gas_start": 9950515
+        },
+        "phase_gas": {
+          "admission_event": 2927,
+          "edge_updates_and_receipt_loads": 669388,
+          "headers": 12374,
+          "receipt_storage": 117038,
+          "route_validation": 105896,
+          "token_transfer": 15830
+        },
+        "profile_event_excluded": true,
+        "transaction_id": 52
+      },
+      "gas_used": 967561,
+      "hops_per_path": 8,
+      "path_count": 4,
+      "profile_gas_used": 970588,
+      "profile_status": true,
+      "revert_cause": null,
+      "status": true,
+      "unique_edges": 8
+    },
+    {
+      "aggregation": "canonical",
+      "calldata_bytes": 14212,
+      "case": "unique",
+      "edge_occurrences": 64,
+      "end_to_end_latency_ms": 74.45100000000001,
+      "gas_profile": {
+        "checkpoints": {
+          "gas_after_admission_event": 4203875,
+          "gas_after_edge_updates": 4222637,
+          "gas_after_headers": 9890549,
+          "gas_after_receipt": 9422451,
+          "gas_after_route_validation": 9539490,
+          "gas_after_token_transfer": 4206806,
+          "gas_start": 9908395
+        },
+        "phase_gas": {
+          "admission_event": 2931,
+          "edge_updates_and_receipt_loads": 5199814,
+          "headers": 17846,
+          "receipt_storage": 117039,
+          "route_validation": 351059,
+          "token_transfer": 15831
+        },
+        "profile_event_excluded": true,
+        "transaction_id": 54
+      },
+      "gas_used": 5790748,
+      "hops_per_path": 8,
+      "path_count": 8,
+      "profile_gas_used": 5793780,
+      "profile_status": true,
+      "revert_cause": null,
+      "status": true,
+      "unique_edges": 64
+    },
+    {
+      "aggregation": "canonical",
+      "calldata_bytes": 8836,
+      "case": "overlap",
+      "edge_occurrences": 64,
+      "end_to_end_latency_ms": 71.867,
+      "gas_profile": {
+        "checkpoints": {
+          "gas_after_admission_event": 8922870,
+          "gas_after_edge_updates": 8941627,
+          "gas_after_headers": 9915497,
+          "gas_after_receipt": 9611015,
+          "gas_after_route_validation": 9728053,
+          "gas_after_token_transfer": 8925797,
+          "gas_start": 9933343
+        },
+        "phase_gas": {
+          "admission_event": 2927,
+          "edge_updates_and_receipt_loads": 669388,
+          "headers": 17846,
+          "receipt_storage": 117038,
+          "route_validation": 187444,
+          "token_transfer": 15830
+        },
+        "profile_event_excluded": true,
+        "transaction_id": 56
+      },
+      "gas_used": 1071753,
+      "hops_per_path": 8,
+      "path_count": 8,
+      "profile_gas_used": 1074780,
+      "profile_status": true,
+      "revert_cause": null,
+      "status": true,
+      "unique_edges": 8
+    },
+    {
+      "aggregation": "quadratic",
+      "calldata_bytes": 356,
+      "case": "hop-scaling",
+      "edge_occurrences": 1,
+      "end_to_end_latency_ms": 67.75699999999999,
+      "gas_profile": {
+        "checkpoints": {
+          "gas_after_admission_event": 9721556,
+          "gas_after_edge_updates": 9740146,
+          "gas_after_headers": 9963386,
+          "gas_after_receipt": 9842778,
+          "gas_after_route_validation": 9959816,
+          "gas_after_token_transfer": 9724319,
+          "gas_start": 9971652
+        },
+        "phase_gas": {
+          "admission_event": 2763,
+          "edge_updates_and_receipt_loads": 102632,
+          "headers": 8266,
+          "receipt_storage": 117038,
+          "route_validation": 3570,
+          "token_transfer": 15827
+        },
+        "profile_event_excluded": true,
+        "transaction_id": 2
+      },
+      "gas_used": 273134,
+      "hops_per_path": 1,
+      "path_count": 1,
+      "profile_gas_used": 276093,
+      "profile_status": true,
+      "revert_cause": null,
+      "status": true,
+      "unique_edges": 1
+    },
+    {
+      "aggregation": "quadratic",
+      "calldata_bytes": 932,
+      "case": "hop-scaling",
+      "edge_occurrences": 4,
+      "end_to_end_latency_ms": 68.203,
+      "gas_profile": {
+        "checkpoints": {
+          "gas_after_admission_event": 9705771,
+          "gas_after_edge_updates": 9724361,
+          "gas_after_headers": 9956726,
+          "gas_after_receipt": 9826994,
+          "gas_after_route_validation": 9944032,
+          "gas_after_token_transfer": 9708533,
+          "gas_start": 9969096
+        },
+        "phase_gas": {
+          "admission_event": 2762,
+          "edge_updates_and_receipt_loads": 102633,
+          "headers": 12370,
+          "receipt_storage": 117038,
+          "route_validation": 12694,
+          "token_transfer": 15828
+        },
+        "profile_event_excluded": true,
+        "transaction_id": 4
+      },
+      "gas_used": 288919,
+      "hops_per_path": 1,
+      "path_count": 4,
+      "profile_gas_used": 291878,
+      "profile_status": true,
+      "revert_cause": null,
+      "status": true,
+      "unique_edges": 1
+    },
+    {
+      "aggregation": "quadratic",
+      "calldata_bytes": 1700,
+      "case": "hop-scaling",
+      "edge_occurrences": 8,
+      "end_to_end_latency_ms": 68.09700000000001,
+      "gas_profile": {
+        "checkpoints": {
+          "gas_after_admission_event": 9684723,
+          "gas_after_edge_updates": 9703313,
+          "gas_after_headers": 9947846,
+          "gas_after_receipt": 9805947,
+          "gas_after_route_validation": 9922985,
+          "gas_after_token_transfer": 9687486,
+          "gas_start": 9965688
+        },
+        "phase_gas": {
+          "admission_event": 2763,
+          "edge_updates_and_receipt_loads": 102634,
+          "headers": 17842,
+          "receipt_storage": 117038,
+          "route_validation": 24861,
+          "token_transfer": 15827
+        },
+        "profile_event_excluded": true,
+        "transaction_id": 6
+      },
+      "gas_used": 309967,
+      "hops_per_path": 1,
+      "path_count": 8,
+      "profile_gas_used": 312926,
+      "profile_status": true,
+      "revert_cause": null,
+      "status": true,
+      "unique_edges": 1
+    },
+    {
+      "aggregation": "quadratic",
+      "calldata_bytes": 388,
+      "case": "hop-scaling",
+      "edge_occurrences": 2,
+      "end_to_end_latency_ms": 68.562,
+      "gas_profile": {
+        "checkpoints": {
+          "gas_after_admission_event": 9636200,
+          "gas_after_edge_updates": 9654790,
+          "gas_after_headers": 9963246,
+          "gas_after_receipt": 9838002,
+          "gas_after_route_validation": 9955040,
+          "gas_after_token_transfer": 9638962,
+          "gas_start": 9971512
+        },
+        "phase_gas": {
+          "admission_event": 2762,
+          "edge_updates_and_receipt_loads": 183212,
+          "headers": 8266,
+          "receipt_storage": 117038,
+          "route_validation": 8206,
+          "token_transfer": 15828
+        },
+        "profile_event_excluded": true,
+        "transaction_id": 8
+      },
+      "gas_used": 358454,
+      "hops_per_path": 2,
+      "path_count": 1,
+      "profile_gas_used": 361449,
+      "profile_status": true,
+      "revert_cause": null,
+      "status": true,
+      "unique_edges": 2
+    },
+    {
+      "aggregation": "quadratic",
+      "calldata_bytes": 1060,
+      "case": "hop-scaling",
+      "edge_occurrences": 8,
+      "end_to_end_latency_ms": 66.25699999999999,
+      "gas_profile": {
+        "checkpoints": {
+          "gas_after_admission_event": 9117777,
+          "gas_after_edge_updates": 9136368,
+          "gas_after_headers": 9956178,
+          "gas_after_receipt": 9803070,
+          "gas_after_route_validation": 9920109,
+          "gas_after_token_transfer": 9120541,
+          "gas_start": 9968548
+        },
+        "phase_gas": {
+          "admission_event": 2764,
+          "edge_updates_and_receipt_loads": 666702,
+          "headers": 12370,
+          "receipt_storage": 117039,
+          "route_validation": 36069,
+          "token_transfer": 15827
+        },
+        "profile_event_excluded": true,
+        "transaction_id": 10
+      },
+      "gas_used": 876661,
+      "hops_per_path": 2,
+      "path_count": 4,
+      "profile_gas_used": 879873,
+      "profile_status": true,
+      "revert_cause": null,
+      "status": true,
+      "unique_edges": 8
+    },
+    {
+      "aggregation": "quadratic",
+      "calldata_bytes": 1956,
+      "case": "hop-scaling",
+      "edge_occurrences": 16,
+      "end_to_end_latency_ms": 67.411,
+      "gas_profile": {
+        "checkpoints": {
+          "gas_after_admission_event": 8415594,
+          "gas_after_edge_updates": 8434187,
+          "gas_after_headers": 9946738,
+          "gas_after_receipt": 9745561,
+          "gas_after_route_validation": 9862602,
+          "gas_after_token_transfer": 8418359,
+          "gas_start": 9964580
+        },
+        "phase_gas": {
+          "admission_event": 2765,
+          "edge_updates_and_receipt_loads": 1311374,
+          "headers": 17842,
+          "receipt_storage": 117041,
+          "route_validation": 84136,
+          "token_transfer": 15828
+        },
+        "profile_event_excluded": true,
+        "transaction_id": 12
+      },
+      "gas_used": 1578556,
+      "hops_per_path": 2,
+      "path_count": 8,
+      "profile_gas_used": 1582057,
+      "profile_status": true,
+      "revert_cause": null,
+      "status": true,
+      "unique_edges": 16
+    },
+    {
+      "aggregation": "quadratic",
+      "calldata_bytes": 452,
+      "case": "hop-scaling",
+      "edge_occurrences": 4,
+      "end_to_end_latency_ms": 67.75,
+      "gas_profile": {
+        "checkpoints": {
+          "gas_after_admission_event": 9464088,
+          "gas_after_edge_updates": 9482678,
+          "gas_after_headers": 9962966,
+          "gas_after_receipt": 9827052,
+          "gas_after_route_validation": 9944090,
+          "gas_after_token_transfer": 9466851,
+          "gas_start": 9971232
+        },
+        "phase_gas": {
+          "admission_event": 2763,
+          "edge_updates_and_receipt_loads": 344374,
+          "headers": 8266,
+          "receipt_storage": 117038,
+          "route_validation": 18876,
+          "token_transfer": 15827
+        },
+        "profile_event_excluded": true,
+        "transaction_id": 14
+      },
+      "gas_used": 530494,
+      "hops_per_path": 4,
+      "path_count": 1,
+      "profile_gas_used": 533562,
+      "profile_status": true,
+      "revert_cause": null,
+      "status": true,
+      "unique_edges": 4
+    },
+    {
+      "aggregation": "quadratic",
+      "calldata_bytes": 1316,
+      "case": "hop-scaling",
+      "edge_occurrences": 16,
+      "end_to_end_latency_ms": 68.964,
+      "gas_profile": {
+        "checkpoints": {
+          "gas_after_admission_event": 8417252,
+          "gas_after_edge_updates": 8435845,
+          "gas_after_headers": 9955046,
+          "gas_after_receipt": 9747219,
+          "gas_after_route_validation": 9864260,
+          "gas_after_token_transfer": 8420017,
+          "gas_start": 9967416
+        },
+        "phase_gas": {
+          "admission_event": 2765,
+          "edge_updates_and_receipt_loads": 1311374,
+          "headers": 12370,
+          "receipt_storage": 117041,
+          "route_validation": 90786,
+          "token_transfer": 15828
+        },
+        "profile_event_excluded": true,
+        "transaction_id": 16
+      },
+      "gas_used": 1576898,
+      "hops_per_path": 4,
+      "path_count": 4,
+      "profile_gas_used": 1580399,
+      "profile_status": true,
+      "revert_cause": null,
+      "status": true,
+      "unique_edges": 16
+    },
+    {
+      "aggregation": "quadratic",
+      "calldata_bytes": 2468,
+      "case": "hop-scaling",
+      "edge_occurrences": 32,
+      "end_to_end_latency_ms": 69.623,
+      "gas_profile": {
+        "checkpoints": {
+          "gas_after_admission_event": 6982468,
+          "gas_after_edge_updates": 7001063,
+          "gas_after_headers": 9944570,
+          "gas_after_receipt": 9601855,
+          "gas_after_route_validation": 9718900,
+          "gas_after_token_transfer": 6985235,
+          "gas_start": 9962412
+        },
+        "phase_gas": {
+          "admission_event": 2767,
+          "edge_updates_and_receipt_loads": 2600792,
+          "headers": 17842,
+          "receipt_storage": 117045,
+          "route_validation": 225670,
+          "token_transfer": 15828
+        },
+        "profile_event_excluded": true,
+        "transaction_id": 18
+      },
+      "gas_used": 3011106,
+      "hops_per_path": 4,
+      "path_count": 8,
+      "profile_gas_used": 3015187,
+      "profile_status": true,
+      "revert_cause": null,
+      "status": true,
+      "unique_edges": 32
+    },
+    {
+      "aggregation": "quadratic",
+      "calldata_bytes": 580,
+      "case": "hop-scaling",
+      "edge_occurrences": 8,
+      "end_to_end_latency_ms": 67.818,
+      "gas_profile": {
+        "checkpoints": {
+          "gas_after_admission_event": 9114264,
+          "gas_after_edge_updates": 9132855,
+          "gas_after_headers": 9962406,
+          "gas_after_receipt": 9799557,
+          "gas_after_route_validation": 9916596,
+          "gas_after_token_transfer": 9117028,
+          "gas_start": 9970672
+        },
+        "phase_gas": {
+          "admission_event": 2764,
+          "edge_updates_and_receipt_loads": 666702,
+          "headers": 8266,
+          "receipt_storage": 117039,
+          "route_validation": 45810,
+          "token_transfer": 15827
+        },
+        "profile_event_excluded": true,
+        "transaction_id": 20
+      },
+      "gas_used": 880174,
+      "hops_per_path": 8,
+      "path_count": 1,
+      "profile_gas_used": 883386,
+      "profile_status": true,
+      "revert_cause": null,
+      "status": true,
+      "unique_edges": 8
+    },
+    {
+      "aggregation": "quadratic",
+      "calldata_bytes": 1828,
+      "case": "hop-scaling",
+      "edge_occurrences": 32,
+      "end_to_end_latency_ms": 69.9,
+      "gas_profile": {
+        "checkpoints": {
+          "gas_after_admission_event": 6969726,
+          "gas_after_edge_updates": 6988321,
+          "gas_after_headers": 9952830,
+          "gas_after_receipt": 9589113,
+          "gas_after_route_validation": 9706158,
+          "gas_after_token_transfer": 6972493,
+          "gas_start": 9965200
+        },
+        "phase_gas": {
+          "admission_event": 2767,
+          "edge_updates_and_receipt_loads": 2600792,
+          "headers": 12370,
+          "receipt_storage": 117045,
+          "route_validation": 246672,
+          "token_transfer": 15828
+        },
+        "profile_event_excluded": true,
+        "transaction_id": 22
+      },
+      "gas_used": 3023848,
+      "hops_per_path": 8,
+      "path_count": 4,
+      "profile_gas_used": 3027929,
+      "profile_status": true,
+      "revert_cause": null,
+      "status": true,
+      "unique_edges": 32
+    },
+    {
+      "aggregation": "quadratic",
+      "calldata_bytes": 3492,
+      "case": "hop-scaling",
+      "edge_occurrences": 64,
+      "end_to_end_latency_ms": 71.758,
+      "gas_profile": {
+        "checkpoints": {
+          "gas_after_admission_event": 3958631,
+          "gas_after_edge_updates": 3977232,
+          "gas_after_headers": 9940042,
+          "gas_after_receipt": 9157144,
+          "gas_after_route_validation": 9274195,
+          "gas_after_token_transfer": 3961402,
+          "gas_start": 9957884
+        },
+        "phase_gas": {
+          "admission_event": 2771,
+          "edge_updates_and_receipt_loads": 5179912,
+          "headers": 17842,
+          "receipt_storage": 117051,
+          "route_validation": 665847,
+          "token_transfer": 15830
+        },
+        "profile_event_excluded": true,
+        "transaction_id": 24
+      },
+      "gas_used": 6033791,
+      "hops_per_path": 8,
+      "path_count": 8,
+      "profile_gas_used": 6039030,
+      "profile_status": true,
+      "revert_cause": null,
+      "status": true,
+      "unique_edges": 64
+    },
+    {
+      "aggregation": "quadratic",
+      "calldata_bytes": 452,
+      "case": "unique",
+      "edge_occurrences": 4,
+      "end_to_end_latency_ms": 68.657,
+      "gas_profile": {
+        "checkpoints": {
+          "gas_after_admission_event": 9464088,
+          "gas_after_edge_updates": 9482678,
+          "gas_after_headers": 9962966,
+          "gas_after_receipt": 9827052,
+          "gas_after_route_validation": 9944090,
+          "gas_after_token_transfer": 9466851,
+          "gas_start": 9971232
+        },
+        "phase_gas": {
+          "admission_event": 2763,
+          "edge_updates_and_receipt_loads": 344374,
+          "headers": 8266,
+          "receipt_storage": 117038,
+          "route_validation": 18876,
+          "token_transfer": 15827
+        },
+        "profile_event_excluded": true,
+        "transaction_id": 26
+      },
+      "gas_used": 530494,
+      "hops_per_path": 4,
+      "path_count": 1,
+      "profile_gas_used": 533562,
+      "profile_status": true,
+      "revert_cause": null,
+      "status": true,
+      "unique_edges": 4
+    },
+    {
+      "aggregation": "quadratic",
+      "calldata_bytes": 452,
+      "case": "overlap",
+      "edge_occurrences": 4,
+      "end_to_end_latency_ms": 67.993,
+      "gas_profile": {
+        "checkpoints": {
+          "gas_after_admission_event": 9464088,
+          "gas_after_edge_updates": 9482678,
+          "gas_after_headers": 9962966,
+          "gas_after_receipt": 9827052,
+          "gas_after_route_validation": 9944090,
+          "gas_after_token_transfer": 9466851,
+          "gas_start": 9971232
+        },
+        "phase_gas": {
+          "admission_event": 2763,
+          "edge_updates_and_receipt_loads": 344374,
+          "headers": 8266,
+          "receipt_storage": 117038,
+          "route_validation": 18876,
+          "token_transfer": 15827
+        },
+        "profile_event_excluded": true,
+        "transaction_id": 28
+      },
+      "gas_used": 530494,
+      "hops_per_path": 4,
+      "path_count": 1,
+      "profile_gas_used": 533562,
+      "profile_status": true,
+      "revert_cause": null,
+      "status": true,
+      "unique_edges": 4
+    },
+    {
+      "aggregation": "quadratic",
+      "calldata_bytes": 740,
+      "case": "unique",
+      "edge_occurrences": 8,
+      "end_to_end_latency_ms": 68.48,
+      "gas_profile": {
+        "checkpoints": {
+          "gas_after_admission_event": 9117934,
+          "gas_after_edge_updates": 9136525,
+          "gas_after_headers": 9960326,
+          "gas_after_receipt": 9803227,
+          "gas_after_route_validation": 9920266,
+          "gas_after_token_transfer": 9120698,
+          "gas_start": 9969960
+        },
+        "phase_gas": {
+          "admission_event": 2764,
+          "edge_updates_and_receipt_loads": 666702,
+          "headers": 9634,
+          "receipt_storage": 117039,
+          "route_validation": 40060,
+          "token_transfer": 15827
+        },
+        "profile_event_excluded": true,
+        "transaction_id": 30
+      },
+      "gas_used": 876504,
+      "hops_per_path": 4,
+      "path_count": 2,
+      "profile_gas_used": 879716,
+      "profile_status": true,
+      "revert_cause": null,
+      "status": true,
+      "unique_edges": 8
+    },
+    {
+      "aggregation": "quadratic",
+      "calldata_bytes": 740,
+      "case": "overlap",
+      "edge_occurrences": 8,
+      "end_to_end_latency_ms": 69.667,
+      "gas_profile": {
+        "checkpoints": {
+          "gas_after_admission_event": 9449251,
+          "gas_after_edge_updates": 9467842,
+          "gas_after_headers": 9960326,
+          "gas_after_receipt": 9812217,
+          "gas_after_route_validation": 9929256,
+          "gas_after_token_transfer": 9452014,
+          "gas_start": 9969960
+        },
+        "phase_gas": {
+          "admission_event": 2763,
+          "edge_updates_and_receipt_loads": 344375,
+          "headers": 9634,
+          "receipt_storage": 117039,
+          "route_validation": 31070,
+          "token_transfer": 15828
+        },
+        "profile_event_excluded": true,
+        "transaction_id": 32
+      },
+      "gas_used": 545331,
+      "hops_per_path": 4,
+      "path_count": 2,
+      "profile_gas_used": 548398,
+      "profile_status": true,
+      "revert_cause": null,
+      "status": true,
+      "unique_edges": 4
+    },
+    {
+      "aggregation": "quadratic",
+      "calldata_bytes": 1316,
+      "case": "unique",
+      "edge_occurrences": 16,
+      "end_to_end_latency_ms": 68.69699999999999,
+      "gas_profile": {
+        "checkpoints": {
+          "gas_after_admission_event": 8417252,
+          "gas_after_edge_updates": 8435845,
+          "gas_after_headers": 9955046,
+          "gas_after_receipt": 9747219,
+          "gas_after_route_validation": 9864260,
+          "gas_after_token_transfer": 8420017,
+          "gas_start": 9967416
+        },
+        "phase_gas": {
+          "admission_event": 2765,
+          "edge_updates_and_receipt_loads": 1311374,
+          "headers": 12370,
+          "receipt_storage": 117041,
+          "route_validation": 90786,
+          "token_transfer": 15828
+        },
+        "profile_event_excluded": true,
+        "transaction_id": 34
+      },
+      "gas_used": 1576898,
+      "hops_per_path": 4,
+      "path_count": 4,
+      "profile_gas_used": 1580399,
+      "profile_status": true,
+      "revert_cause": null,
+      "status": true,
+      "unique_edges": 16
+    },
+    {
+      "aggregation": "quadratic",
+      "calldata_bytes": 1316,
+      "case": "overlap",
+      "edge_occurrences": 16,
+      "end_to_end_latency_ms": 74.078,
+      "gas_profile": {
+        "checkpoints": {
+          "gas_after_admission_event": 9419575,
+          "gas_after_edge_updates": 9438166,
+          "gas_after_headers": 9955046,
+          "gas_after_receipt": 9782545,
+          "gas_after_route_validation": 9899585,
+          "gas_after_token_transfer": 9422339,
+          "gas_start": 9967416
+        },
+        "phase_gas": {
+          "admission_event": 2764,
+          "edge_updates_and_receipt_loads": 344379,
+          "headers": 12370,
+          "receipt_storage": 117040,
+          "route_validation": 55461,
+          "token_transfer": 15827
+        },
+        "profile_event_excluded": true,
+        "transaction_id": 36
+      },
+      "gas_used": 575007,
+      "hops_per_path": 4,
+      "path_count": 4,
+      "profile_gas_used": 578075,
+      "profile_status": true,
+      "revert_cause": null,
+      "status": true,
+      "unique_edges": 4
+    },
+    {
+      "aggregation": "quadratic",
+      "calldata_bytes": 2468,
+      "case": "unique",
+      "edge_occurrences": 32,
+      "end_to_end_latency_ms": 70.12400000000001,
+      "gas_profile": {
+        "checkpoints": {
+          "gas_after_admission_event": 6982468,
+          "gas_after_edge_updates": 7001063,
+          "gas_after_headers": 9944570,
+          "gas_after_receipt": 9601855,
+          "gas_after_route_validation": 9718900,
+          "gas_after_token_transfer": 6985235,
+          "gas_start": 9962412
+        },
+        "phase_gas": {
+          "admission_event": 2767,
+          "edge_updates_and_receipt_loads": 2600792,
+          "headers": 17842,
+          "receipt_storage": 117045,
+          "route_validation": 225670,
+          "token_transfer": 15828
+        },
+        "profile_event_excluded": true,
+        "transaction_id": 38
+      },
+      "gas_used": 3011106,
+      "hops_per_path": 4,
+      "path_count": 8,
+      "profile_gas_used": 3015187,
+      "profile_status": true,
+      "revert_cause": null,
+      "status": true,
+      "unique_edges": 32
+    },
+    {
+      "aggregation": "quadratic",
+      "calldata_bytes": 2468,
+      "case": "overlap",
+      "edge_occurrences": 32,
+      "end_to_end_latency_ms": 68.69500000000001,
+      "gas_profile": {
+        "checkpoints": {
+          "gas_after_admission_event": 9360296,
+          "gas_after_edge_updates": 9378888,
+          "gas_after_headers": 9944570,
+          "gas_after_receipt": 9723273,
+          "gas_after_route_validation": 9840315,
+          "gas_after_token_transfer": 9363060,
+          "gas_start": 9962412
+        },
+        "phase_gas": {
+          "admission_event": 2764,
+          "edge_updates_and_receipt_loads": 344385,
+          "headers": 17842,
+          "receipt_storage": 117042,
+          "route_validation": 104255,
+          "token_transfer": 15828
+        },
+        "profile_event_excluded": true,
+        "transaction_id": 40
+      },
+      "gas_used": 634286,
+      "hops_per_path": 4,
+      "path_count": 8,
+      "profile_gas_used": 637355,
+      "profile_status": true,
+      "revert_cause": null,
+      "status": true,
+      "unique_edges": 4
+    },
+    {
+      "aggregation": "quadratic",
+      "calldata_bytes": 580,
+      "case": "unique",
+      "edge_occurrences": 8,
+      "end_to_end_latency_ms": 68.35199999999999,
+      "gas_profile": {
+        "checkpoints": {
+          "gas_after_admission_event": 9114264,
+          "gas_after_edge_updates": 9132855,
+          "gas_after_headers": 9962406,
+          "gas_after_receipt": 9799557,
+          "gas_after_route_validation": 9916596,
+          "gas_after_token_transfer": 9117028,
+          "gas_start": 9970672
+        },
+        "phase_gas": {
+          "admission_event": 2764,
+          "edge_updates_and_receipt_loads": 666702,
+          "headers": 8266,
+          "receipt_storage": 117039,
+          "route_validation": 45810,
+          "token_transfer": 15827
+        },
+        "profile_event_excluded": true,
+        "transaction_id": 42
+      },
+      "gas_used": 880174,
+      "hops_per_path": 8,
+      "path_count": 1,
+      "profile_gas_used": 883386,
+      "profile_status": true,
+      "revert_cause": null,
+      "status": true,
+      "unique_edges": 8
+    },
+    {
+      "aggregation": "quadratic",
+      "calldata_bytes": 580,
+      "case": "overlap",
+      "edge_occurrences": 8,
+      "end_to_end_latency_ms": 67.547,
+      "gas_profile": {
+        "checkpoints": {
+          "gas_after_admission_event": 9114240,
+          "gas_after_edge_updates": 9132831,
+          "gas_after_headers": 9962382,
+          "gas_after_receipt": 9799533,
+          "gas_after_route_validation": 9916572,
+          "gas_after_token_transfer": 9117004,
+          "gas_start": 9970648
+        },
+        "phase_gas": {
+          "admission_event": 2764,
+          "edge_updates_and_receipt_loads": 666702,
+          "headers": 8266,
+          "receipt_storage": 117039,
+          "route_validation": 45810,
+          "token_transfer": 15827
+        },
+        "profile_event_excluded": true,
+        "transaction_id": 44
+      },
+      "gas_used": 880198,
+      "hops_per_path": 8,
+      "path_count": 1,
+      "profile_gas_used": 883410,
+      "profile_status": true,
+      "revert_cause": null,
+      "status": true,
+      "unique_edges": 8
+    },
+    {
+      "aggregation": "quadratic",
+      "calldata_bytes": 996,
+      "case": "unique",
+      "edge_occurrences": 16,
+      "end_to_end_latency_ms": 69.559,
+      "gas_profile": {
+        "checkpoints": {
+          "gas_after_admission_event": 8410005,
+          "gas_after_edge_updates": 8428598,
+          "gas_after_headers": 9958966,
+          "gas_after_receipt": 9739972,
+          "gas_after_route_validation": 9857013,
+          "gas_after_token_transfer": 8412770,
+          "gas_start": 9968600
+        },
+        "phase_gas": {
+          "admission_event": 2765,
+          "edge_updates_and_receipt_loads": 1311374,
+          "headers": 9634,
+          "receipt_storage": 117041,
+          "route_validation": 101953,
+          "token_transfer": 15828
+        },
+        "profile_event_excluded": true,
+        "transaction_id": 46
+      },
+      "gas_used": 1584145,
+      "hops_per_path": 8,
+      "path_count": 2,
+      "profile_gas_used": 1587646,
+      "profile_status": true,
+      "revert_cause": null,
+      "status": true,
+      "unique_edges": 16
+    },
+    {
+      "aggregation": "quadratic",
+      "calldata_bytes": 996,
+      "case": "overlap",
+      "edge_occurrences": 16,
+      "end_to_end_latency_ms": 68.383,
+      "gas_profile": {
+        "checkpoints": {
+          "gas_after_admission_event": 9079892,
+          "gas_after_edge_updates": 9098483,
+          "gas_after_headers": 9958966,
+          "gas_after_receipt": 9765191,
+          "gas_after_route_validation": 9882231,
+          "gas_after_token_transfer": 9082656,
+          "gas_start": 9968600
+        },
+        "phase_gas": {
+          "admission_event": 2764,
+          "edge_updates_and_receipt_loads": 666708,
+          "headers": 9634,
+          "receipt_storage": 117040,
+          "route_validation": 76735,
+          "token_transfer": 15827
+        },
+        "profile_event_excluded": true,
+        "transaction_id": 48
+      },
+      "gas_used": 914546,
+      "hops_per_path": 8,
+      "path_count": 2,
+      "profile_gas_used": 917759,
+      "profile_status": true,
+      "revert_cause": null,
+      "status": true,
+      "unique_edges": 8
+    },
+    {
+      "aggregation": "quadratic",
+      "calldata_bytes": 1828,
+      "case": "unique",
+      "edge_occurrences": 32,
+      "end_to_end_latency_ms": 69.813,
+      "gas_profile": {
+        "checkpoints": {
+          "gas_after_admission_event": 6969270,
+          "gas_after_edge_updates": 6987865,
+          "gas_after_headers": 9952374,
+          "gas_after_receipt": 9588657,
+          "gas_after_route_validation": 9705702,
+          "gas_after_token_transfer": 6972037,
+          "gas_start": 9964744
+        },
+        "phase_gas": {
+          "admission_event": 2767,
+          "edge_updates_and_receipt_loads": 2600792,
+          "headers": 12370,
+          "receipt_storage": 117045,
+          "route_validation": 246672,
+          "token_transfer": 15828
+        },
+        "profile_event_excluded": true,
+        "transaction_id": 50
+      },
+      "gas_used": 3024304,
+      "hops_per_path": 8,
+      "path_count": 4,
+      "profile_gas_used": 3028385,
+      "profile_status": true,
+      "revert_cause": null,
+      "status": true,
+      "unique_edges": 32
+    },
+    {
+      "aggregation": "quadratic",
+      "calldata_bytes": 1828,
+      "case": "overlap",
+      "edge_occurrences": 32,
+      "end_to_end_latency_ms": 68.88900000000001,
+      "gas_profile": {
+        "checkpoints": {
+          "gas_after_admission_event": 9011422,
+          "gas_after_edge_updates": 9030015,
+          "gas_after_headers": 9952374,
+          "gas_after_receipt": 9696734,
+          "gas_after_route_validation": 9813776,
+          "gas_after_token_transfer": 9014187,
+          "gas_start": 9964744
+        },
+        "phase_gas": {
+          "admission_event": 2765,
+          "edge_updates_and_receipt_loads": 666719,
+          "headers": 12370,
+          "receipt_storage": 117042,
+          "route_validation": 138598,
+          "token_transfer": 15828
+        },
+        "profile_event_excluded": true,
+        "transaction_id": 52
+      },
+      "gas_used": 983016,
+      "hops_per_path": 8,
+      "path_count": 4,
+      "profile_gas_used": 986229,
+      "profile_status": true,
+      "revert_cause": null,
+      "status": true,
+      "unique_edges": 8
+    },
+    {
+      "aggregation": "quadratic",
+      "calldata_bytes": 3492,
+      "case": "unique",
+      "edge_occurrences": 64,
+      "end_to_end_latency_ms": 72.09100000000001,
+      "gas_profile": {
+        "checkpoints": {
+          "gas_after_admission_event": 3957743,
+          "gas_after_edge_updates": 3976344,
+          "gas_after_headers": 9939154,
+          "gas_after_receipt": 9156256,
+          "gas_after_route_validation": 9273307,
+          "gas_after_token_transfer": 3960514,
+          "gas_start": 9956996
+        },
+        "phase_gas": {
+          "admission_event": 2771,
+          "edge_updates_and_receipt_loads": 5179912,
+          "headers": 17842,
+          "receipt_storage": 117051,
+          "route_validation": 665847,
+          "token_transfer": 15830
+        },
+        "profile_event_excluded": true,
+        "transaction_id": 54
+      },
+      "gas_used": 6034679,
+      "hops_per_path": 8,
+      "path_count": 8,
+      "profile_gas_used": 6039918,
+      "profile_status": true,
+      "revert_cause": null,
+      "status": true,
+      "unique_edges": 64
+    },
+    {
+      "aggregation": "quadratic",
+      "calldata_bytes": 3492,
+      "case": "overlap",
+      "edge_occurrences": 64,
+      "end_to_end_latency_ms": 68.752,
+      "gas_profile": {
+        "checkpoints": {
+          "gas_after_admission_event": 8874399,
+          "gas_after_edge_updates": 8892994,
+          "gas_after_headers": 9939154,
+          "gas_after_receipt": 9559736,
+          "gas_after_route_validation": 9676782,
+          "gas_after_token_transfer": 8877165,
+          "gas_start": 9956996
+        },
+        "phase_gas": {
+          "admission_event": 2766,
+          "edge_updates_and_receipt_loads": 666742,
+          "headers": 17842,
+          "receipt_storage": 117046,
+          "route_validation": 262372,
+          "token_transfer": 15829
+        },
+        "profile_event_excluded": true,
+        "transaction_id": 56
+      },
+      "gas_used": 1120039,
+      "hops_per_path": 8,
+      "path_count": 8,
+      "profile_gas_used": 1123254,
+      "profile_status": true,
+      "revert_cause": null,
+      "status": true,
+      "unique_edges": 8
+    }
+  ]
+}

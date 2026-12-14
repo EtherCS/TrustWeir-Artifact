@@ -1,0 +1,7 @@
+admission_end_to_end_latency_ms,available_after_resolution,available_before_timeout,capacity_preserved,deadline_seconds,direct_capacity_created,direct_capacity_not_created,finalized,gas_per_role_resolution,receipts,reserved_after_resolution,reserved_before_timeout,resolution_end_to_end_latency_ms,resolution_gas,resolution_transactions,role_resolutions,root_available_after_resolution,root_available_before_timeout,root_total_after_resolution,scenario
+140.014,,,,2,,,True,,,0,10,136.875,45439,1,,,,,routed-withhold-sender
+137.072,,,,2,,,True,,,0,0,136.32,34714,1,,,,,routed-withhold-receiver
+146.50199999999998,,,,2,,,True,,,0,10,256.251,78588,2,,,,,routed-withhold-both
+131.447,,,,,0,True,True,,,0,100,144.79600000000002,43629,,,,,100,seed-sender-timeout
+146.91899999999998,100,100,True,,,,True,,,,,146.93800000000002,34714,,,100,100,,seed-receiver-timeout-after-success
+,,,,,,,True,15390.375,4,,,141.476,123123,,8,,,,bounded-batch-role-timeout

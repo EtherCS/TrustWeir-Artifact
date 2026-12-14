@@ -1,0 +1,215 @@
+{
+  "aggregate_rows": 176,
+  "algorithm_comparison_h_max": 6,
+  "algorithm_comparison_k_max": 4,
+  "algorithm_max_h_max": 10,
+  "algorithm_max_k_max": 8,
+  "best_observed_admission_rate": 0.5,
+  "best_observed_topology_feasible_admission_rate": 0.8928571428571429,
+  "confidence_level": 0.95,
+  "confidence_method": "two-sided Student-t interval over independent seed-level metrics",
+  "elapsed_seconds": 1357.2452615639195,
+  "graphs": [
+    {
+      "edges": 1628,
+      "eligible_reachable_ordered_pairs": 20509,
+      "graph": "observed",
+      "reachable_ordered_pair_fraction": 0.018443842909431008,
+      "request_value_cap": 4937008661100028,
+      "request_value_policy": "min(cap, source_max_available_outgoing_capacity)",
+      "sampled_topology_feasibility_rate": 0.56,
+      "sampled_topology_feasible_queries": 56,
+      "vertices": 1055
+    },
+    {
+      "edges": 768,
+      "eligible_reachable_ordered_pairs": 16256,
+      "graph": "synthetic-128",
+      "reachable_ordered_pair_fraction": 1.0,
+      "request_value_cap": 50,
+      "request_value_policy": "min(cap, source_max_available_outgoing_capacity)",
+      "sampled_topology_feasibility_rate": 1.0,
+      "sampled_topology_feasible_queries": 100,
+      "vertices": 128
+    },
+    {
+      "edges": 3072,
+      "eligible_reachable_ordered_pairs": 261632,
+      "graph": "synthetic-512",
+      "reachable_ordered_pair_fraction": 1.0,
+      "request_value_cap": 50,
+      "request_value_policy": "min(cap, source_max_available_outgoing_capacity)",
+      "sampled_topology_feasibility_rate": 1.0,
+      "sampled_topology_feasible_queries": 100,
+      "vertices": 512
+    },
+    {
+      "edges": 6144,
+      "eligible_reachable_ordered_pairs": 1047552,
+      "graph": "synthetic-1024",
+      "reachable_ordered_pair_fraction": 1.0,
+      "request_value_cap": 50,
+      "request_value_policy": "min(cap, source_max_available_outgoing_capacity)",
+      "sampled_topology_feasibility_rate": 1.0,
+      "sampled_topology_feasible_queries": 100,
+      "vertices": 1024
+    },
+    {
+      "edges": 12288,
+      "eligible_reachable_ordered_pairs": 4192256,
+      "graph": "synthetic-2048",
+      "reachable_ordered_pair_fraction": 1.0,
+      "request_value_cap": 50,
+      "request_value_policy": "min(cap, source_max_available_outgoing_capacity)",
+      "sampled_topology_feasibility_rate": 0.99,
+      "sampled_topology_feasible_queries": 99,
+      "vertices": 2048
+    },
+    {
+      "edges": 24576,
+      "eligible_reachable_ordered_pairs": 16773120,
+      "graph": "synthetic-4096",
+      "reachable_ordered_pair_fraction": 1.0,
+      "request_value_cap": 50,
+      "request_value_policy": "min(cap, source_max_available_outgoing_capacity)",
+      "sampled_topology_feasibility_rate": 1.0,
+      "sampled_topology_feasible_queries": 100,
+      "vertices": 4096
+    },
+    {
+      "edges": 49152,
+      "eligible_reachable_ordered_pairs": 67100672,
+      "graph": "synthetic-8192",
+      "reachable_ordered_pair_fraction": 1.0,
+      "request_value_cap": 50,
+      "request_value_policy": "min(cap, source_max_available_outgoing_capacity)",
+      "sampled_topology_feasibility_rate": 1.0,
+      "sampled_topology_feasible_queries": 100,
+      "vertices": 8192
+    }
+  ],
+  "measurements": 17600,
+  "note": "Routing requests are sampled from ordered source-destination pairs reachable through positive available capacity. For each source, the request value is min(cap, the source's largest outgoing available edge), where cap is the configured graph-level value. Unrestricted maximum flow is computed only after request generation to classify whether the fixed request value is topology-feasible. Results report both overall admission and admission conditioned on topology-feasible requests. The primary capacity-scaling algorithm is swept over every H_max/K_max pair; configured baselines run at the maximum and middle bounds to compare algorithm behavior under both route budgets. When observed_algorithm_k_max is configured, all pathfinders also run on the Ethereum-derived graph at that common path budget across every H_max.",
+  "observed_algorithm_k_max": 4,
+  "pathfinder_algorithms": [
+    "capacity-scaling",
+    "unscaled-bfs",
+    "repeated-widest"
+  ],
+  "per_seed_summaries": {
+    "2027": {
+      "algorithm_comparison_h_max": 6,
+      "algorithm_comparison_k_max": 4,
+      "algorithm_max_h_max": 10,
+      "algorithm_max_k_max": 8,
+      "best_observed_admission_rate": 0.5,
+      "best_observed_topology_feasible_admission_rate": 0.8928571428571429,
+      "elapsed_seconds": 1356.5568836675957,
+      "graphs": [
+        {
+          "edges": 1628,
+          "eligible_reachable_ordered_pairs": 20509,
+          "graph": "observed",
+          "reachable_ordered_pair_fraction": 0.018443842909431008,
+          "request_value_cap": 4937008661100028,
+          "request_value_policy": "min(cap, source_max_available_outgoing_capacity)",
+          "sampled_topology_feasibility_rate": 0.56,
+          "sampled_topology_feasible_queries": 56,
+          "vertices": 1055
+        },
+        {
+          "edges": 768,
+          "eligible_reachable_ordered_pairs": 16256,
+          "graph": "synthetic-128",
+          "reachable_ordered_pair_fraction": 1.0,
+          "request_value_cap": 50,
+          "request_value_policy": "min(cap, source_max_available_outgoing_capacity)",
+          "sampled_topology_feasibility_rate": 1.0,
+          "sampled_topology_feasible_queries": 100,
+          "vertices": 128
+        },
+        {
+          "edges": 3072,
+          "eligible_reachable_ordered_pairs": 261632,
+          "graph": "synthetic-512",
+          "reachable_ordered_pair_fraction": 1.0,
+          "request_value_cap": 50,
+          "request_value_policy": "min(cap, source_max_available_outgoing_capacity)",
+          "sampled_topology_feasibility_rate": 1.0,
+          "sampled_topology_feasible_queries": 100,
+          "vertices": 512
+        },
+        {
+          "edges": 6144,
+          "eligible_reachable_ordered_pairs": 1047552,
+          "graph": "synthetic-1024",
+          "reachable_ordered_pair_fraction": 1.0,
+          "request_value_cap": 50,
+          "request_value_policy": "min(cap, source_max_available_outgoing_capacity)",
+          "sampled_topology_feasibility_rate": 1.0,
+          "sampled_topology_feasible_queries": 100,
+          "vertices": 1024
+        },
+        {
+          "edges": 12288,
+          "eligible_reachable_ordered_pairs": 4192256,
+          "graph": "synthetic-2048",
+          "reachable_ordered_pair_fraction": 1.0,
+          "request_value_cap": 50,
+          "request_value_policy": "min(cap, source_max_available_outgoing_capacity)",
+          "sampled_topology_feasibility_rate": 0.99,
+          "sampled_topology_feasible_queries": 99,
+          "vertices": 2048
+        },
+        {
+          "edges": 24576,
+          "eligible_reachable_ordered_pairs": 16773120,
+          "graph": "synthetic-4096",
+          "reachable_ordered_pair_fraction": 1.0,
+          "request_value_cap": 50,
+          "request_value_policy": "min(cap, source_max_available_outgoing_capacity)",
+          "sampled_topology_feasibility_rate": 1.0,
+          "sampled_topology_feasible_queries": 100,
+          "vertices": 4096
+        },
+        {
+          "edges": 49152,
+          "eligible_reachable_ordered_pairs": 67100672,
+          "graph": "synthetic-8192",
+          "reachable_ordered_pair_fraction": 1.0,
+          "request_value_cap": 50,
+          "request_value_policy": "min(cap, source_max_available_outgoing_capacity)",
+          "sampled_topology_feasibility_rate": 1.0,
+          "sampled_topology_feasible_queries": 100,
+          "vertices": 8192
+        }
+      ],
+      "measurements": 17600,
+      "note": "Routing requests are sampled from ordered source-destination pairs reachable through positive available capacity. For each source, the request value is min(cap, the source's largest outgoing available edge), where cap is the configured graph-level value. Unrestricted maximum flow is computed only after request generation to classify whether the fixed request value is topology-feasible. Results report both overall admission and admission conditioned on topology-feasible requests. The primary capacity-scaling algorithm is swept over every H_max/K_max pair; configured baselines run at the maximum and middle bounds to compare algorithm behavior under both route budgets. When observed_algorithm_k_max is configured, all pathfinders also run on the Ethereum-derived graph at that common path budget across every H_max.",
+      "observed_algorithm_k_max": 4,
+      "pathfinder_algorithms": [
+        "capacity-scaling",
+        "unscaled-bfs",
+        "repeated-widest"
+      ],
+      "query_count_per_graph": 100,
+      "routing_latency_us": {
+        "count": 17600,
+        "max": 58554744.021,
+        "mean": 55413.03483068179,
+        "min": 302.431,
+        "p50": 8365.937,
+        "p95": 118374.4346,
+        "p99": 274107.05823999876
+      },
+      "seed": 2027,
+      "utility_algorithm": "capacity-scaling"
+    }
+  },
+  "query_count_per_graph": 100,
+  "seed_count": 1,
+  "seeds": [
+    2027
+  ],
+  "utility_algorithm": "capacity-scaling"
+}

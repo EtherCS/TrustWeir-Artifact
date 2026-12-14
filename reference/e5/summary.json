@@ -1,0 +1,256 @@
+{
+  "aggregate_rows": 63,
+  "baseline_reachable_ordered_pairs": 20509,
+  "confidence_level": 0.95,
+  "confidence_method": "two-sided Student-t interval over independent seed-level metrics",
+  "directed_edges": 1628,
+  "elapsed_seconds": 89.78271265601506,
+  "graphs": [
+    {
+      "baseline_reachable_ordered_pairs": 20509,
+      "budgets": [
+        1,
+        2,
+        5,
+        8,
+        10,
+        16,
+        20,
+        33,
+        50,
+        81
+      ],
+      "directed_edges": 1628,
+      "graph": "observed",
+      "vertices": 1055
+    },
+    {
+      "baseline_reachable_ordered_pairs": 16256,
+      "budgets": [
+        1,
+        2,
+        4,
+        5,
+        8,
+        10,
+        15,
+        20,
+        38,
+        50
+      ],
+      "directed_edges": 768,
+      "graph": "synthetic-128",
+      "vertices": 128
+    },
+    {
+      "baseline_reachable_ordered_pairs": 65280,
+      "budgets": [
+        1,
+        2,
+        5,
+        8,
+        10,
+        15,
+        20,
+        31,
+        50,
+        77
+      ],
+      "directed_edges": 1536,
+      "graph": "synthetic-256",
+      "vertices": 256
+    },
+    {
+      "baseline_reachable_ordered_pairs": 261632,
+      "budgets": [
+        1,
+        2,
+        3,
+        5,
+        10,
+        15,
+        20,
+        31,
+        50,
+        61,
+        154
+      ],
+      "directed_edges": 3072,
+      "graph": "synthetic-512",
+      "vertices": 512
+    },
+    {
+      "baseline_reachable_ordered_pairs": 1047552,
+      "budgets": [
+        1,
+        2,
+        5,
+        6,
+        10,
+        20,
+        31,
+        50,
+        61,
+        123,
+        307
+      ],
+      "directed_edges": 6144,
+      "graph": "synthetic-1024",
+      "vertices": 1024
+    },
+    {
+      "baseline_reachable_ordered_pairs": 4192256,
+      "budgets": [
+        1,
+        2,
+        5,
+        10,
+        12,
+        20,
+        50,
+        61,
+        123,
+        246,
+        614
+      ],
+      "directed_edges": 12288,
+      "graph": "synthetic-2048",
+      "vertices": 2048
+    }
+  ],
+  "maximum_random_mean_displaced_pair_fraction": 0.12896533229313967,
+  "maximum_targeted_displaced_pair_fraction": 0.6578087668828319,
+  "measurements": 63,
+  "note": "Every evaluated observed or synthetic topology is converted to unit edge capacity, so targeted and random attacks consume exactly the same capacity budget. Fractional budgets make robustness comparable across graph sizes.",
+  "per_seed_summaries": {
+    "2027": {
+      "baseline_reachable_ordered_pairs": 20509,
+      "directed_edges": 1628,
+      "elapsed_seconds": 89.7738687400124,
+      "graphs": [
+        {
+          "baseline_reachable_ordered_pairs": 20509,
+          "budgets": [
+            1,
+            2,
+            5,
+            8,
+            10,
+            16,
+            20,
+            33,
+            50,
+            81
+          ],
+          "directed_edges": 1628,
+          "graph": "observed",
+          "vertices": 1055
+        },
+        {
+          "baseline_reachable_ordered_pairs": 16256,
+          "budgets": [
+            1,
+            2,
+            4,
+            5,
+            8,
+            10,
+            15,
+            20,
+            38,
+            50
+          ],
+          "directed_edges": 768,
+          "graph": "synthetic-128",
+          "vertices": 128
+        },
+        {
+          "baseline_reachable_ordered_pairs": 65280,
+          "budgets": [
+            1,
+            2,
+            5,
+            8,
+            10,
+            15,
+            20,
+            31,
+            50,
+            77
+          ],
+          "directed_edges": 1536,
+          "graph": "synthetic-256",
+          "vertices": 256
+        },
+        {
+          "baseline_reachable_ordered_pairs": 261632,
+          "budgets": [
+            1,
+            2,
+            3,
+            5,
+            10,
+            15,
+            20,
+            31,
+            50,
+            61,
+            154
+          ],
+          "directed_edges": 3072,
+          "graph": "synthetic-512",
+          "vertices": 512
+        },
+        {
+          "baseline_reachable_ordered_pairs": 1047552,
+          "budgets": [
+            1,
+            2,
+            5,
+            6,
+            10,
+            20,
+            31,
+            50,
+            61,
+            123,
+            307
+          ],
+          "directed_edges": 6144,
+          "graph": "synthetic-1024",
+          "vertices": 1024
+        },
+        {
+          "baseline_reachable_ordered_pairs": 4192256,
+          "budgets": [
+            1,
+            2,
+            5,
+            10,
+            12,
+            20,
+            50,
+            61,
+            123,
+            246,
+            614
+          ],
+          "directed_edges": 12288,
+          "graph": "synthetic-2048",
+          "vertices": 2048
+        }
+      ],
+      "maximum_random_mean_displaced_pair_fraction": 0.12896533229313967,
+      "maximum_targeted_displaced_pair_fraction": 0.6578087668828319,
+      "measurements": 63,
+      "note": "Every evaluated observed or synthetic topology is converted to unit edge capacity, so targeted and random attacks consume exactly the same capacity budget. Fractional budgets make robustness comparable across graph sizes.",
+      "seed": 2027,
+      "vertices": 1055
+    }
+  },
+  "seed_count": 1,
+  "seeds": [
+    2027
+  ],
+  "vertices": 1055
+}

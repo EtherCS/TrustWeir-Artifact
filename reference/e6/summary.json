@@ -1,0 +1,2066 @@
+{
+  "aggregation_methods": [
+    "canonical-commit",
+    "canonical-store",
+    "quadratic-store"
+  ],
+  "aggregation_summaries": {
+    "canonical-commit": {
+      "calldata_bytes": {
+        "count": 28,
+        "max": 14212.0,
+        "mean": 4474.857142857143,
+        "min": 772.0,
+        "p50": 3076.0,
+        "p95": 12330.399999999992,
+        "p99": 14212.0
+      },
+      "failed_route_measurements": 0,
+      "route_gas": {
+        "count": 28,
+        "max": 2685098.0,
+        "mean": 736512.9642857143,
+        "min": 168807.0,
+        "p50": 450052.0,
+        "p95": 2237740.6999999983,
+        "p99": 2684443.52
+      },
+      "route_measurements": 28,
+      "successful_route_gas": {
+        "count": 28,
+        "max": 2685098.0,
+        "mean": 736512.9642857143,
+        "min": 168807.0,
+        "p50": 450052.0,
+        "p95": 2237740.6999999983,
+        "p99": 2684443.52
+      },
+      "successful_route_measurements": 28
+    },
+    "canonical-store": {
+      "calldata_bytes": {
+        "count": 28,
+        "max": 14212.0,
+        "mean": 4474.857142857143,
+        "min": 772.0,
+        "p50": 3076.0,
+        "p95": 12330.399999999992,
+        "p99": 14212.0
+      },
+      "failed_route_measurements": 0,
+      "route_gas": {
+        "count": 28,
+        "max": 4134277.0,
+        "mean": 1071207.857142857,
+        "min": 192379.0,
+        "p50": 632016.0,
+        "p95": 3433432.549999997,
+        "p99": 4133622.52
+      },
+      "route_measurements": 28,
+      "successful_route_gas": {
+        "count": 28,
+        "max": 4134277.0,
+        "mean": 1071207.857142857,
+        "min": 192379.0,
+        "p50": 632016.0,
+        "p95": 3433432.549999997,
+        "p99": 4133622.52
+      },
+      "successful_route_measurements": 28
+    },
+    "quadratic-store": {
+      "calldata_bytes": {
+        "count": 28,
+        "max": 3492.0,
+        "mean": 1438.2857142857142,
+        "min": 356.0,
+        "p50": 1188.0,
+        "p95": 3492.0,
+        "p99": 3492.0
+      },
+      "failed_route_measurements": 0,
+      "route_gas": {
+        "count": 28,
+        "max": 4528973.0,
+        "mean": 1109808.4642857143,
+        "min": 186863.0,
+        "p50": 623624.0,
+        "p95": 3720218.849999997,
+        "p99": 4528733.24
+      },
+      "route_measurements": 28,
+      "successful_route_gas": {
+        "count": 28,
+        "max": 4528973.0,
+        "mean": 1109808.4642857143,
+        "min": 186863.0,
+        "p50": 623624.0,
+        "p95": 3720218.849999997,
+        "p99": 4528733.24
+      },
+      "successful_route_measurements": 28
+    }
+  },
+  "baseline_enabled": true,
+  "baseline_escrow_timeout": 2,
+  "baseline_native_amount_wei": 1,
+  "baseline_summaries": {
+    "erc20_transfer": {
+      "calldata_bytes": {
+        "count": 2,
+        "max": 68.0,
+        "mean": 68.0,
+        "min": 68.0,
+        "p50": 68.0,
+        "p95": 68.0,
+        "p99": 68.0
+      },
+      "gas_used": {
+        "count": 2,
+        "max": 51029.0,
+        "mean": 42479.0,
+        "min": 33929.0,
+        "p50": 42479.0,
+        "p95": 50174.0,
+        "p99": 50858.0
+      },
+      "measurements": 2,
+      "reference_gas_used": 51029,
+      "reference_variant": "transfer-zero-balance",
+      "successful_measurements": 2,
+      "variants": {
+        "transfer-nonzero-balance": {
+          "allowance_state": "not-applicable",
+          "balance_state": "nonzero recipient balance",
+          "calldata_bytes": 68,
+          "gas_used": 33929,
+          "status": true
+        },
+        "transfer-zero-balance": {
+          "allowance_state": "not-applicable",
+          "balance_state": "zero recipient balance",
+          "calldata_bytes": 68,
+          "gas_used": 51029,
+          "status": true
+        }
+      }
+    },
+    "erc20_transfer_from": {
+      "calldata_bytes": {
+        "count": 2,
+        "max": 100.0,
+        "mean": 100.0,
+        "min": 100.0,
+        "p50": 100.0,
+        "p95": 100.0,
+        "p99": 100.0
+      },
+      "gas_used": {
+        "count": 2,
+        "max": 53682.0,
+        "mean": 47628.0,
+        "min": 41574.0,
+        "p50": 47628.0,
+        "p95": 53076.6,
+        "p99": 53560.92
+      },
+      "measurements": 2,
+      "reference_gas_used": 53682,
+      "reference_variant": "transferFrom-zero-balance-unlimited-allowance",
+      "successful_measurements": 2,
+      "variants": {
+        "transferFrom-nonzero-balance-decrementing-allowance": {
+          "allowance_state": "finite nonzero allowance",
+          "balance_state": "nonzero recipient balance",
+          "calldata_bytes": 100,
+          "gas_used": 41574,
+          "status": true
+        },
+        "transferFrom-zero-balance-unlimited-allowance": {
+          "allowance_state": "unlimited allowance",
+          "balance_state": "zero recipient balance",
+          "calldata_bytes": 100,
+          "gas_used": 53682,
+          "status": true
+        }
+      }
+    },
+    "escrow_payment": {
+      "calldata_bytes": {
+        "count": 2,
+        "max": 100.0,
+        "mean": 68.0,
+        "min": 36.0,
+        "p50": 68.0,
+        "p95": 96.8,
+        "p99": 99.36
+      },
+      "gas_used": {
+        "count": 2,
+        "max": 155326.0,
+        "mean": 102329.0,
+        "min": 49332.0,
+        "p50": 102329.0,
+        "p95": 150026.3,
+        "p99": 154266.06
+      },
+      "measurements": 2,
+      "reference_gas_used": 155326,
+      "reference_variant": "deadline-receipt-payment",
+      "successful_measurements": 2,
+      "variants": {
+        "deadline-receipt-finalization": {
+          "allowance_state": "unchanged",
+          "balance_state": "unchanged",
+          "calldata_bytes": 36,
+          "gas_used": 49332,
+          "status": true
+        },
+        "deadline-receipt-payment": {
+          "allowance_state": "unlimited escrow allowance",
+          "balance_state": "zero recipient balance",
+          "calldata_bytes": 100,
+          "gas_used": 155326,
+          "status": true
+        }
+      }
+    },
+    "native_transfer": {
+      "calldata_bytes": {
+        "count": 1,
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "p50": 0.0,
+        "p95": 0.0,
+        "p99": 0.0
+      },
+      "gas_used": {
+        "count": 1,
+        "max": 21000.0,
+        "mean": 21000.0,
+        "min": 21000.0,
+        "p50": 21000.0,
+        "p95": 21000.0,
+        "p99": 21000.0
+      },
+      "measurements": 1,
+      "reference_gas_used": 21000,
+      "reference_variant": "eoa-transfer",
+      "successful_measurements": 1,
+      "variants": {
+        "eoa-transfer": {
+          "allowance_state": "not-applicable",
+          "balance_state": "pre-funded EOA",
+          "calldata_bytes": 0,
+          "gas_used": 21000,
+          "status": true
+        }
+      }
+    }
+  },
+  "baseline_token_amount": 10,
+  "comparison_h_max": [
+    4,
+    8
+  ],
+  "comparison_k_max": [
+    1,
+    4,
+    8
+  ],
+  "elapsed_seconds": 679.8974133152515,
+  "end_to_end_latency_ms": {
+    "count": 98,
+    "max": 161.363,
+    "mean": 141.26619387755105,
+    "min": 122.663,
+    "p50": 141.6615,
+    "p95": 153.9034,
+    "p99": 160.23877
+  },
+  "failed_route_measurements": 0,
+  "feedback_timeout": 3600,
+  "latency_definition": "RPC request start through receipt finalization; includes client/RPC submission and local Anvil mining time.",
+  "max_hops": 8,
+  "max_paths": 8,
+  "max_unique_edges": 64,
+  "maximum_configured_witness": {
+    "aggregation": "canonical-commit",
+    "calldata_bytes": 14212,
+    "case": "unique",
+    "edge_occurrences": 64,
+    "end_to_end_latency_ms": 129.79399999999998,
+    "gas_profile": {
+      "checkpoints": {
+        "gas_after_admission_event": 7309591,
+        "gas_after_edge_updates": 7328357,
+        "gas_after_headers": 9890199,
+        "gas_after_receipt": 9428448,
+        "gas_after_route_validation": 9528187,
+        "gas_after_token_transfer": 7312519,
+        "gas_start": 9908351
+      },
+      "phase_gas": {
+        "admission_event": 2928,
+        "edge_updates_and_receipt_loads": 2100091,
+        "headers": 18152,
+        "receipt_storage": 99739,
+        "route_validation": 362012,
+        "token_transfer": 15838
+      },
+      "profile_event_excluded": true,
+      "transaction_id": 470
+    },
+    "gas_used": 2685098,
+    "hops_per_path": 8,
+    "path_count": 8,
+    "profile_gas_used": 2688060,
+    "profile_status": true,
+    "revert_cause": null,
+    "status": true,
+    "unique_edges": 64
+  },
+  "maximum_configured_witness_within_budget": true,
+  "maximum_measured_route_gas": 4528973,
+  "maximum_successful_route_gas": 4528973,
+  "normalized_route_costs": [
+    {
+      "aggregation": "canonical-commit",
+      "calldata_bytes": 772,
+      "case": "hop-scaling",
+      "edge_occurrences": 1,
+      "gas_per_unique_edge": 168807.0,
+      "gas_used": 168807,
+      "hops_per_path": 1,
+      "path_count": 1,
+      "relative_to": {
+        "erc20_transfer": 3.3080601226753417,
+        "erc20_transfer_from": 3.1445736000894153,
+        "escrow_payment": 1.0867916511079923,
+        "native_transfer": 8.038428571428572
+      },
+      "unique_edges": 1
+    },
+    {
+      "aggregation": "canonical-commit",
+      "calldata_bytes": 1636,
+      "case": "hop-scaling",
+      "edge_occurrences": 4,
+      "gas_per_unique_edge": 187770.0,
+      "gas_used": 187770,
+      "hops_per_path": 1,
+      "path_count": 4,
+      "relative_to": {
+        "erc20_transfer": 3.6796723431774088,
+        "erc20_transfer_from": 3.4978204984911145,
+        "escrow_payment": 1.2088768139268378,
+        "native_transfer": 8.941428571428572
+      },
+      "unique_edges": 1
+    },
+    {
+      "aggregation": "canonical-commit",
+      "calldata_bytes": 2788,
+      "case": "hop-scaling",
+      "edge_occurrences": 8,
+      "gas_per_unique_edge": 213042.0,
+      "gas_used": 213042,
+      "hops_per_path": 1,
+      "path_count": 8,
+      "relative_to": {
+        "erc20_transfer": 4.174920143447843,
+        "erc20_transfer_from": 3.968592824410417,
+        "escrow_payment": 1.3715797741524278,
+        "native_transfer": 10.144857142857143
+      },
+      "unique_edges": 1
+    },
+    {
+      "aggregation": "canonical-commit",
+      "calldata_bytes": 964,
+      "case": "hop-scaling",
+      "edge_occurrences": 2,
+      "gas_per_unique_edge": 104273.0,
+      "gas_used": 208546,
+      "hops_per_path": 2,
+      "path_count": 1,
+      "relative_to": {
+        "erc20_transfer": 4.086813380626703,
+        "erc20_transfer_from": 3.884840356171529,
+        "escrow_payment": 1.3426342016146684,
+        "native_transfer": 9.930761904761905
+      },
+      "unique_edges": 2
+    },
+    {
+      "aggregation": "canonical-commit",
+      "calldata_bytes": 2692,
+      "case": "hop-scaling",
+      "edge_occurrences": 8,
+      "gas_per_unique_edge": 56453.625,
+      "gas_used": 451629,
+      "hops_per_path": 2,
+      "path_count": 4,
+      "relative_to": {
+        "erc20_transfer": 8.850437986243117,
+        "erc20_transfer_from": 8.41304347826087,
+        "escrow_payment": 2.9076201022365864,
+        "native_transfer": 21.50614285714286
+      },
+      "unique_edges": 8
+    },
+    {
+      "aggregation": "canonical-commit",
+      "calldata_bytes": 4996,
+      "case": "hop-scaling",
+      "edge_occurrences": 16,
+      "gas_per_unique_edge": 48484.8125,
+      "gas_used": 775757,
+      "hops_per_path": 2,
+      "path_count": 8,
+      "relative_to": {
+        "erc20_transfer": 15.202277136530208,
+        "erc20_transfer_from": 14.450970530159085,
+        "escrow_payment": 4.99437956298366,
+        "native_transfer": 36.94080952380953
+      },
+      "unique_edges": 16
+    },
+    {
+      "aggregation": "canonical-commit",
+      "calldata_bytes": 1348,
+      "case": "hop-scaling",
+      "edge_occurrences": 4,
+      "gas_per_unique_edge": 71997.25,
+      "gas_used": 287989,
+      "hops_per_path": 4,
+      "path_count": 1,
+      "relative_to": {
+        "erc20_transfer": 5.643634012032374,
+        "erc20_transfer_from": 5.3647218807048915,
+        "escrow_payment": 1.8540939701015928,
+        "native_transfer": 13.713761904761904
+      },
+      "unique_edges": 4
+    },
+    {
+      "aggregation": "canonical-commit",
+      "calldata_bytes": 4228,
+      "case": "hop-scaling",
+      "edge_occurrences": 16,
+      "gas_per_unique_edge": 48091.3125,
+      "gas_used": 769461,
+      "hops_per_path": 4,
+      "path_count": 4,
+      "relative_to": {
+        "erc20_transfer": 15.078896313860746,
+        "erc20_transfer_from": 14.333687269475801,
+        "escrow_payment": 4.9538454605153035,
+        "native_transfer": 36.641
+      },
+      "unique_edges": 16
+    },
+    {
+      "aggregation": "canonical-commit",
+      "calldata_bytes": 8068,
+      "case": "hop-scaling",
+      "edge_occurrences": 32,
+      "gas_per_unique_edge": 44104.0,
+      "gas_used": 1411328,
+      "hops_per_path": 4,
+      "path_count": 8,
+      "relative_to": {
+        "erc20_transfer": 27.657371298673304,
+        "erc20_transfer_from": 26.290525688312655,
+        "escrow_payment": 9.086231538828013,
+        "native_transfer": 67.20609523809524
+      },
+      "unique_edges": 32
+    },
+    {
+      "aggregation": "canonical-commit",
+      "calldata_bytes": 2116,
+      "case": "hop-scaling",
+      "edge_occurrences": 8,
+      "gas_per_unique_edge": 55863.75,
+      "gas_used": 446910,
+      "hops_per_path": 8,
+      "path_count": 1,
+      "relative_to": {
+        "erc20_transfer": 8.757961159340766,
+        "erc20_transfer_from": 8.325136917402482,
+        "escrow_payment": 2.8772388396018695,
+        "native_transfer": 21.28142857142857
+      },
+      "unique_edges": 8
+    },
+    {
+      "aggregation": "canonical-commit",
+      "calldata_bytes": 7300,
+      "case": "hop-scaling",
+      "edge_occurrences": 32,
+      "gas_per_unique_edge": 43908.75,
+      "gas_used": 1405080,
+      "hops_per_path": 8,
+      "path_count": 4,
+      "relative_to": {
+        "erc20_transfer": 27.534931117599797,
+        "erc20_transfer_from": 26.174136582094558,
+        "escrow_payment": 9.046006463824472,
+        "native_transfer": 66.90857142857143
+      },
+      "unique_edges": 32
+    },
+    {
+      "aggregation": "canonical-commit",
+      "calldata_bytes": 14212,
+      "case": "hop-scaling",
+      "edge_occurrences": 64,
+      "gas_per_unique_edge": 41916.78125,
+      "gas_used": 2682674,
+      "hops_per_path": 8,
+      "path_count": 8,
+      "relative_to": {
+        "erc20_transfer": 52.57155734974231,
+        "erc20_transfer_from": 49.97343616109683,
+        "escrow_payment": 17.27124885724219,
+        "native_transfer": 127.74638095238095
+      },
+      "unique_edges": 64
+    },
+    {
+      "aggregation": "canonical-commit",
+      "calldata_bytes": 1348,
+      "case": "unique",
+      "edge_occurrences": 4,
+      "gas_per_unique_edge": 71997.25,
+      "gas_used": 287989,
+      "hops_per_path": 4,
+      "path_count": 1,
+      "relative_to": {
+        "erc20_transfer": 5.643634012032374,
+        "erc20_transfer_from": 5.3647218807048915,
+        "escrow_payment": 1.8540939701015928,
+        "native_transfer": 13.713761904761904
+      },
+      "unique_edges": 4
+    },
+    {
+      "aggregation": "canonical-commit",
+      "calldata_bytes": 1348,
+      "case": "overlap",
+      "edge_occurrences": 4,
+      "gas_per_unique_edge": 71997.25,
+      "gas_used": 287989,
+      "hops_per_path": 4,
+      "path_count": 1,
+      "relative_to": {
+        "erc20_transfer": 5.643634012032374,
+        "erc20_transfer_from": 5.3647218807048915,
+        "escrow_payment": 1.8540939701015928,
+        "native_transfer": 13.713761904761904
+      },
+      "unique_edges": 4
+    },
+    {
+      "aggregation": "canonical-commit",
+      "calldata_bytes": 2308,
+      "case": "unique",
+      "edge_occurrences": 8,
+      "gas_per_unique_edge": 56059.375,
+      "gas_used": 448475,
+      "hops_per_path": 4,
+      "path_count": 2,
+      "relative_to": {
+        "erc20_transfer": 8.788629994708892,
+        "erc20_transfer_from": 8.35429007861108,
+        "escrow_payment": 2.8873144225693057,
+        "native_transfer": 21.35595238095238
+      },
+      "unique_edges": 8
+    },
+    {
+      "aggregation": "canonical-commit",
+      "calldata_bytes": 1924,
+      "case": "overlap",
+      "edge_occurrences": 8,
+      "gas_per_unique_edge": 75680.5,
+      "gas_used": 302722,
+      "hops_per_path": 4,
+      "path_count": 2,
+      "relative_to": {
+        "erc20_transfer": 5.932352191890885,
+        "erc20_transfer_from": 5.639171416862263,
+        "escrow_payment": 1.948946087583534,
+        "native_transfer": 14.415333333333333
+      },
+      "unique_edges": 4
+    },
+    {
+      "aggregation": "canonical-commit",
+      "calldata_bytes": 4228,
+      "case": "unique",
+      "edge_occurrences": 16,
+      "gas_per_unique_edge": 48091.3125,
+      "gas_used": 769461,
+      "hops_per_path": 4,
+      "path_count": 4,
+      "relative_to": {
+        "erc20_transfer": 15.078896313860746,
+        "erc20_transfer_from": 14.333687269475801,
+        "escrow_payment": 4.9538454605153035,
+        "native_transfer": 36.641
+      },
+      "unique_edges": 16
+    },
+    {
+      "aggregation": "canonical-commit",
+      "calldata_bytes": 3076,
+      "case": "overlap",
+      "edge_occurrences": 16,
+      "gas_per_unique_edge": 83056.0,
+      "gas_used": 332224,
+      "hops_per_path": 4,
+      "path_count": 4,
+      "relative_to": {
+        "erc20_transfer": 6.510494032804876,
+        "erc20_transfer_from": 6.188741105025893,
+        "escrow_payment": 2.1388820931460284,
+        "native_transfer": 15.820190476190476
+      },
+      "unique_edges": 4
+    },
+    {
+      "aggregation": "canonical-commit",
+      "calldata_bytes": 8068,
+      "case": "unique",
+      "edge_occurrences": 32,
+      "gas_per_unique_edge": 44107.375,
+      "gas_used": 1411436,
+      "hops_per_path": 4,
+      "path_count": 8,
+      "relative_to": {
+        "erc20_transfer": 27.659487742264204,
+        "erc20_transfer_from": 26.29253753585932,
+        "escrow_payment": 9.086926850623849,
+        "native_transfer": 67.2112380952381
+      },
+      "unique_edges": 32
+    },
+    {
+      "aggregation": "canonical-commit",
+      "calldata_bytes": 5380,
+      "case": "overlap",
+      "edge_occurrences": 32,
+      "gas_per_unique_edge": 97930.0,
+      "gas_used": 391720,
+      "hops_per_path": 4,
+      "path_count": 8,
+      "relative_to": {
+        "erc20_transfer": 7.676419290991397,
+        "erc20_transfer_from": 7.297045564621288,
+        "escrow_payment": 2.5219216357853806,
+        "native_transfer": 18.653333333333332
+      },
+      "unique_edges": 4
+    },
+    {
+      "aggregation": "canonical-commit",
+      "calldata_bytes": 2116,
+      "case": "unique",
+      "edge_occurrences": 8,
+      "gas_per_unique_edge": 55904.25,
+      "gas_used": 447234,
+      "hops_per_path": 8,
+      "path_count": 1,
+      "relative_to": {
+        "erc20_transfer": 8.764310490113465,
+        "erc20_transfer_from": 8.331172460042472,
+        "escrow_payment": 2.879324774989377,
+        "native_transfer": 21.296857142857142
+      },
+      "unique_edges": 8
+    },
+    {
+      "aggregation": "canonical-commit",
+      "calldata_bytes": 2116,
+      "case": "overlap",
+      "edge_occurrences": 8,
+      "gas_per_unique_edge": 55904.25,
+      "gas_used": 447234,
+      "hops_per_path": 8,
+      "path_count": 1,
+      "relative_to": {
+        "erc20_transfer": 8.764310490113465,
+        "erc20_transfer_from": 8.331172460042472,
+        "escrow_payment": 2.879324774989377,
+        "native_transfer": 21.296857142857142
+      },
+      "unique_edges": 8
+    },
+    {
+      "aggregation": "canonical-commit",
+      "calldata_bytes": 3844,
+      "case": "unique",
+      "edge_occurrences": 16,
+      "gas_per_unique_edge": 47932.4375,
+      "gas_used": 766919,
+      "hops_per_path": 8,
+      "path_count": 2,
+      "relative_to": {
+        "erc20_transfer": 15.02908150267495,
+        "erc20_transfer_from": 14.286334339257106,
+        "escrow_payment": 4.9374798810244265,
+        "native_transfer": 36.51995238095238
+      },
+      "unique_edges": 16
+    },
+    {
+      "aggregation": "canonical-commit",
+      "calldata_bytes": 3076,
+      "case": "overlap",
+      "edge_occurrences": 16,
+      "gas_per_unique_edge": 59163.375,
+      "gas_used": 473307,
+      "hops_per_path": 8,
+      "path_count": 2,
+      "relative_to": {
+        "erc20_transfer": 9.275255247016402,
+        "erc20_transfer_from": 8.816865988599531,
+        "escrow_payment": 3.0471846310340833,
+        "native_transfer": 22.53842857142857
+      },
+      "unique_edges": 8
+    },
+    {
+      "aggregation": "canonical-commit",
+      "calldata_bytes": 7300,
+      "case": "unique",
+      "edge_occurrences": 32,
+      "gas_per_unique_edge": 43947.0,
+      "gas_used": 1406304,
+      "hops_per_path": 8,
+      "path_count": 4,
+      "relative_to": {
+        "erc20_transfer": 27.558917478296657,
+        "erc20_transfer_from": 26.196937520956745,
+        "escrow_payment": 9.053886664177279,
+        "native_transfer": 66.96685714285714
+      },
+      "unique_edges": 32
+    },
+    {
+      "aggregation": "canonical-commit",
+      "calldata_bytes": 4996,
+      "case": "overlap",
+      "edge_occurrences": 32,
+      "gas_per_unique_edge": 65683.125,
+      "gas_used": 525465,
+      "hops_per_path": 8,
+      "path_count": 4,
+      "relative_to": {
+        "erc20_transfer": 10.297379921221266,
+        "erc20_transfer_from": 9.788476584329944,
+        "escrow_payment": 3.3829815999896993,
+        "native_transfer": 25.022142857142857
+      },
+      "unique_edges": 8
+    },
+    {
+      "aggregation": "canonical-commit",
+      "calldata_bytes": 14212,
+      "case": "unique",
+      "edge_occurrences": 64,
+      "gas_per_unique_edge": 41954.65625,
+      "gas_used": 2685098,
+      "hops_per_path": 8,
+      "path_count": 8,
+      "relative_to": {
+        "erc20_transfer": 52.619059750338046,
+        "erc20_transfer_from": 50.018590961588615,
+        "escrow_payment": 17.286854744215393,
+        "native_transfer": 127.86180952380953
+      },
+      "unique_edges": 64
+    },
+    {
+      "aggregation": "canonical-commit",
+      "calldata_bytes": 8836,
+      "case": "overlap",
+      "edge_occurrences": 64,
+      "gas_per_unique_edge": 78724.125,
+      "gas_used": 629793,
+      "hops_per_path": 8,
+      "path_count": 8,
+      "relative_to": {
+        "erc20_transfer": 12.341864430029982,
+        "erc20_transfer_from": 11.731921314407064,
+        "escrow_payment": 4.054652794767135,
+        "native_transfer": 29.990142857142857
+      },
+      "unique_edges": 8
+    },
+    {
+      "aggregation": "canonical-store",
+      "calldata_bytes": 772,
+      "case": "hop-scaling",
+      "edge_occurrences": 1,
+      "gas_per_unique_edge": 192379.0,
+      "gas_used": 192379,
+      "hops_per_path": 1,
+      "path_count": 1,
+      "relative_to": {
+        "erc20_transfer": 3.769993533089028,
+        "erc20_transfer_from": 3.5836779553667895,
+        "escrow_payment": 1.2385498886213513,
+        "native_transfer": 9.160904761904762
+      },
+      "unique_edges": 1
+    },
+    {
+      "aggregation": "canonical-store",
+      "calldata_bytes": 1636,
+      "case": "hop-scaling",
+      "edge_occurrences": 4,
+      "gas_per_unique_edge": 211342.0,
+      "gas_used": 211342,
+      "hops_per_path": 1,
+      "path_count": 4,
+      "relative_to": {
+        "erc20_transfer": 4.1416057535910955,
+        "erc20_transfer_from": 3.9369248537684887,
+        "escrow_payment": 1.3606350514401968,
+        "native_transfer": 10.063904761904762
+      },
+      "unique_edges": 1
+    },
+    {
+      "aggregation": "canonical-store",
+      "calldata_bytes": 2788,
+      "case": "hop-scaling",
+      "edge_occurrences": 8,
+      "gas_per_unique_edge": 236614.0,
+      "gas_used": 236614,
+      "hops_per_path": 1,
+      "path_count": 8,
+      "relative_to": {
+        "erc20_transfer": 4.636853553861529,
+        "erc20_transfer_from": 4.407697179687791,
+        "escrow_payment": 1.5233380116657869,
+        "native_transfer": 11.267333333333333
+      },
+      "unique_edges": 1
+    },
+    {
+      "aggregation": "canonical-store",
+      "calldata_bytes": 964,
+      "case": "hop-scaling",
+      "edge_occurrences": 2,
+      "gas_per_unique_edge": 127372.5,
+      "gas_used": 254745,
+      "hops_per_path": 2,
+      "path_count": 1,
+      "relative_to": {
+        "erc20_transfer": 4.9921613200337065,
+        "erc20_transfer_from": 4.74544540069297,
+        "escrow_payment": 1.6400666984278227,
+        "native_transfer": 12.130714285714285
+      },
+      "unique_edges": 2
+    },
+    {
+      "aggregation": "canonical-store",
+      "calldata_bytes": 2692,
+      "case": "hop-scaling",
+      "edge_occurrences": 8,
+      "gas_per_unique_edge": 79199.125,
+      "gas_used": 633593,
+      "hops_per_path": 2,
+      "path_count": 4,
+      "relative_to": {
+        "erc20_transfer": 12.416331889709772,
+        "erc20_transfer_from": 11.802708542900787,
+        "escrow_payment": 4.079117469065063,
+        "native_transfer": 30.171095238095237
+      },
+      "unique_edges": 8
+    },
+    {
+      "aggregation": "canonical-store",
+      "calldata_bytes": 4996,
+      "case": "hop-scaling",
+      "edge_occurrences": 16,
+      "gas_per_unique_edge": 71171.4375,
+      "gas_used": 1138743,
+      "hops_per_path": 2,
+      "path_count": 8,
+      "relative_to": {
+        "erc20_transfer": 22.3156048521429,
+        "erc20_transfer_from": 21.212752878059685,
+        "escrow_payment": 7.331309632643602,
+        "native_transfer": 54.225857142857144
+      },
+      "unique_edges": 16
+    },
+    {
+      "aggregation": "canonical-store",
+      "calldata_bytes": 1348,
+      "case": "hop-scaling",
+      "edge_occurrences": 4,
+      "gas_per_unique_edge": 94860.75,
+      "gas_used": 379443,
+      "hops_per_path": 4,
+      "path_count": 1,
+      "relative_to": {
+        "erc20_transfer": 7.435830606125928,
+        "erc20_transfer_from": 7.068346931932491,
+        "escrow_payment": 2.4428814235865213,
+        "native_transfer": 18.068714285714286
+      },
+      "unique_edges": 4
+    },
+    {
+      "aggregation": "canonical-store",
+      "calldata_bytes": 4228,
+      "case": "hop-scaling",
+      "edge_occurrences": 16,
+      "gas_per_unique_edge": 70777.9375,
+      "gas_used": 1132447,
+      "hops_per_path": 4,
+      "path_count": 4,
+      "relative_to": {
+        "erc20_transfer": 22.192224029473437,
+        "erc20_transfer_from": 21.095469617376402,
+        "escrow_payment": 7.290775530175244,
+        "native_transfer": 53.92604761904762
+      },
+      "unique_edges": 16
+    },
+    {
+      "aggregation": "canonical-store",
+      "calldata_bytes": 8068,
+      "case": "hop-scaling",
+      "edge_occurrences": 32,
+      "gas_per_unique_edge": 66761.4375,
+      "gas_used": 2136366,
+      "hops_per_path": 4,
+      "path_count": 8,
+      "relative_to": {
+        "erc20_transfer": 41.86572341217739,
+        "erc20_transfer_from": 39.79669162847882,
+        "escrow_payment": 13.754078518728353,
+        "native_transfer": 101.73171428571429
+      },
+      "unique_edges": 32
+    },
+    {
+      "aggregation": "canonical-store",
+      "calldata_bytes": 2116,
+      "case": "hop-scaling",
+      "edge_occurrences": 8,
+      "gas_per_unique_edge": 78609.25,
+      "gas_used": 628874,
+      "hops_per_path": 8,
+      "path_count": 1,
+      "relative_to": {
+        "erc20_transfer": 12.323855062807423,
+        "erc20_transfer_from": 11.714801982042397,
+        "escrow_payment": 4.0487362064303465,
+        "native_transfer": 29.946380952380952
+      },
+      "unique_edges": 8
+    },
+    {
+      "aggregation": "canonical-store",
+      "calldata_bytes": 7300,
+      "case": "hop-scaling",
+      "edge_occurrences": 32,
+      "gas_per_unique_edge": 66566.1875,
+      "gas_used": 2130118,
+      "hops_per_path": 8,
+      "path_count": 4,
+      "relative_to": {
+        "erc20_transfer": 41.74328323110388,
+        "erc20_transfer_from": 39.68030252226072,
+        "escrow_payment": 13.713853443724812,
+        "native_transfer": 101.43419047619048
+      },
+      "unique_edges": 32
+    },
+    {
+      "aggregation": "canonical-store",
+      "calldata_bytes": 14212,
+      "case": "hop-scaling",
+      "edge_occurrences": 64,
+      "gas_per_unique_edge": 64560.203125,
+      "gas_used": 4131853,
+      "hops_per_path": 8,
+      "path_count": 8,
+      "relative_to": {
+        "erc20_transfer": 80.97068333692606,
+        "erc20_transfer_from": 76.96905852986103,
+        "escrow_payment": 26.601167866294116,
+        "native_transfer": 196.75490476190475
+      },
+      "unique_edges": 64
+    },
+    {
+      "aggregation": "canonical-store",
+      "calldata_bytes": 1348,
+      "case": "unique",
+      "edge_occurrences": 4,
+      "gas_per_unique_edge": 94860.75,
+      "gas_used": 379443,
+      "hops_per_path": 4,
+      "path_count": 1,
+      "relative_to": {
+        "erc20_transfer": 7.435830606125928,
+        "erc20_transfer_from": 7.068346931932491,
+        "escrow_payment": 2.4428814235865213,
+        "native_transfer": 18.068714285714286
+      },
+      "unique_edges": 4
+    },
+    {
+      "aggregation": "canonical-store",
+      "calldata_bytes": 1348,
+      "case": "overlap",
+      "edge_occurrences": 4,
+      "gas_per_unique_edge": 94860.75,
+      "gas_used": 379443,
+      "hops_per_path": 4,
+      "path_count": 1,
+      "relative_to": {
+        "erc20_transfer": 7.435830606125928,
+        "erc20_transfer_from": 7.068346931932491,
+        "escrow_payment": 2.4428814235865213,
+        "native_transfer": 18.068714285714286
+      },
+      "unique_edges": 4
+    },
+    {
+      "aggregation": "canonical-store",
+      "calldata_bytes": 2308,
+      "case": "unique",
+      "edge_occurrences": 8,
+      "gas_per_unique_edge": 78804.875,
+      "gas_used": 630439,
+      "hops_per_path": 4,
+      "path_count": 2,
+      "relative_to": {
+        "erc20_transfer": 12.354523898175547,
+        "erc20_transfer_from": 11.743955143250997,
+        "escrow_payment": 4.058811789397783,
+        "native_transfer": 30.020904761904763
+      },
+      "unique_edges": 8
+    },
+    {
+      "aggregation": "canonical-store",
+      "calldata_bytes": 1924,
+      "case": "overlap",
+      "edge_occurrences": 8,
+      "gas_per_unique_edge": 98544.0,
+      "gas_used": 394176,
+      "hops_per_path": 4,
+      "path_count": 2,
+      "relative_to": {
+        "erc20_transfer": 7.724548785984441,
+        "erc20_transfer_from": 7.342796468089863,
+        "escrow_payment": 2.5377335410684623,
+        "native_transfer": 18.770285714285713
+      },
+      "unique_edges": 4
+    },
+    {
+      "aggregation": "canonical-store",
+      "calldata_bytes": 4228,
+      "case": "unique",
+      "edge_occurrences": 16,
+      "gas_per_unique_edge": 70777.9375,
+      "gas_used": 1132447,
+      "hops_per_path": 4,
+      "path_count": 4,
+      "relative_to": {
+        "erc20_transfer": 22.192224029473437,
+        "erc20_transfer_from": 21.095469617376402,
+        "escrow_payment": 7.290775530175244,
+        "native_transfer": 53.92604761904762
+      },
+      "unique_edges": 16
+    },
+    {
+      "aggregation": "canonical-store",
+      "calldata_bytes": 3076,
+      "case": "overlap",
+      "edge_occurrences": 16,
+      "gas_per_unique_edge": 105919.5,
+      "gas_used": 423678,
+      "hops_per_path": 4,
+      "path_count": 4,
+      "relative_to": {
+        "erc20_transfer": 8.30269062689843,
+        "erc20_transfer_from": 7.892366156253493,
+        "escrow_payment": 2.7276695466309566,
+        "native_transfer": 20.175142857142855
+      },
+      "unique_edges": 4
+    },
+    {
+      "aggregation": "canonical-store",
+      "calldata_bytes": 8068,
+      "case": "unique",
+      "edge_occurrences": 32,
+      "gas_per_unique_edge": 66761.4375,
+      "gas_used": 2136366,
+      "hops_per_path": 4,
+      "path_count": 8,
+      "relative_to": {
+        "erc20_transfer": 41.86572341217739,
+        "erc20_transfer_from": 39.79669162847882,
+        "escrow_payment": 13.754078518728353,
+        "native_transfer": 101.73171428571429
+      },
+      "unique_edges": 32
+    },
+    {
+      "aggregation": "canonical-store",
+      "calldata_bytes": 5380,
+      "case": "overlap",
+      "edge_occurrences": 32,
+      "gas_per_unique_edge": 120733.5,
+      "gas_used": 482934,
+      "hops_per_path": 4,
+      "path_count": 8,
+      "relative_to": {
+        "erc20_transfer": 9.463912677105176,
+        "erc20_transfer_from": 8.996199843522968,
+        "escrow_payment": 3.109163951946229,
+        "native_transfer": 22.99685714285714
+      },
+      "unique_edges": 4
+    },
+    {
+      "aggregation": "canonical-store",
+      "calldata_bytes": 2116,
+      "case": "unique",
+      "edge_occurrences": 8,
+      "gas_per_unique_edge": 78649.75,
+      "gas_used": 629198,
+      "hops_per_path": 8,
+      "path_count": 1,
+      "relative_to": {
+        "erc20_transfer": 12.330204393580122,
+        "erc20_transfer_from": 11.72083752468239,
+        "escrow_payment": 4.0508221418178545,
+        "native_transfer": 29.961809523809524
+      },
+      "unique_edges": 8
+    },
+    {
+      "aggregation": "canonical-store",
+      "calldata_bytes": 2116,
+      "case": "overlap",
+      "edge_occurrences": 8,
+      "gas_per_unique_edge": 78649.75,
+      "gas_used": 629198,
+      "hops_per_path": 8,
+      "path_count": 1,
+      "relative_to": {
+        "erc20_transfer": 12.330204393580122,
+        "erc20_transfer_from": 11.72083752468239,
+        "escrow_payment": 4.0508221418178545,
+        "native_transfer": 29.961809523809524
+      },
+      "unique_edges": 8
+    },
+    {
+      "aggregation": "canonical-store",
+      "calldata_bytes": 3844,
+      "case": "unique",
+      "edge_occurrences": 16,
+      "gas_per_unique_edge": 70619.0625,
+      "gas_used": 1129905,
+      "hops_per_path": 8,
+      "path_count": 2,
+      "relative_to": {
+        "erc20_transfer": 22.14240921828764,
+        "erc20_transfer_from": 21.048116687157705,
+        "escrow_payment": 7.274409950684367,
+        "native_transfer": 53.805
+      },
+      "unique_edges": 16
+    },
+    {
+      "aggregation": "canonical-store",
+      "calldata_bytes": 3076,
+      "case": "overlap",
+      "edge_occurrences": 16,
+      "gas_per_unique_edge": 81908.875,
+      "gas_used": 655271,
+      "hops_per_path": 8,
+      "path_count": 2,
+      "relative_to": {
+        "erc20_transfer": 12.841149150483059,
+        "erc20_transfer_from": 12.206531053239447,
+        "escrow_payment": 4.21868199786256,
+        "native_transfer": 31.203380952380954
+      },
+      "unique_edges": 8
+    },
+    {
+      "aggregation": "canonical-store",
+      "calldata_bytes": 7300,
+      "case": "unique",
+      "edge_occurrences": 32,
+      "gas_per_unique_edge": 66604.4375,
+      "gas_used": 2131342,
+      "hops_per_path": 8,
+      "path_count": 4,
+      "relative_to": {
+        "erc20_transfer": 41.76726959180074,
+        "erc20_transfer_from": 39.70310346112291,
+        "escrow_payment": 13.721733644077617,
+        "native_transfer": 101.4924761904762
+      },
+      "unique_edges": 32
+    },
+    {
+      "aggregation": "canonical-store",
+      "calldata_bytes": 4996,
+      "case": "overlap",
+      "edge_occurrences": 32,
+      "gas_per_unique_edge": 88428.625,
+      "gas_used": 707429,
+      "hops_per_path": 8,
+      "path_count": 4,
+      "relative_to": {
+        "erc20_transfer": 13.863273824687923,
+        "erc20_transfer_from": 13.17814164896986,
+        "escrow_payment": 4.554478966818176,
+        "native_transfer": 33.68709523809524
+      },
+      "unique_edges": 8
+    },
+    {
+      "aggregation": "canonical-store",
+      "calldata_bytes": 14212,
+      "case": "unique",
+      "edge_occurrences": 64,
+      "gas_per_unique_edge": 64598.078125,
+      "gas_used": 4134277,
+      "hops_per_path": 8,
+      "path_count": 8,
+      "relative_to": {
+        "erc20_transfer": 81.0181857375218,
+        "erc20_transfer_from": 77.01421333035282,
+        "escrow_payment": 26.61677375326732,
+        "native_transfer": 196.87033333333332
+      },
+      "unique_edges": 64
+    },
+    {
+      "aggregation": "canonical-store",
+      "calldata_bytes": 8836,
+      "case": "overlap",
+      "edge_occurrences": 64,
+      "gas_per_unique_edge": 101469.625,
+      "gas_used": 811757,
+      "hops_per_path": 8,
+      "path_count": 8,
+      "relative_to": {
+        "erc20_transfer": 15.90775833349664,
+        "erc20_transfer_from": 15.121586379046981,
+        "escrow_payment": 5.226150161595612,
+        "native_transfer": 38.655095238095235
+      },
+      "unique_edges": 8
+    },
+    {
+      "aggregation": "quadratic-store",
+      "calldata_bytes": 356,
+      "case": "hop-scaling",
+      "edge_occurrences": 1,
+      "gas_per_unique_edge": 186863.0,
+      "gas_used": 186863,
+      "hops_per_path": 1,
+      "path_count": 1,
+      "relative_to": {
+        "erc20_transfer": 3.661898136353838,
+        "erc20_transfer_from": 3.4809247047427445,
+        "escrow_payment": 1.2030374824562533,
+        "native_transfer": 8.898238095238096
+      },
+      "unique_edges": 1
+    },
+    {
+      "aggregation": "quadratic-store",
+      "calldata_bytes": 932,
+      "case": "hop-scaling",
+      "edge_occurrences": 4,
+      "gas_per_unique_edge": 202663.0,
+      "gas_used": 202663,
+      "hops_per_path": 1,
+      "path_count": 4,
+      "relative_to": {
+        "erc20_transfer": 3.9715259950224384,
+        "erc20_transfer_from": 3.7752505495324318,
+        "escrow_payment": 1.3047590229581654,
+        "native_transfer": 9.650619047619047
+      },
+      "unique_edges": 1
+    },
+    {
+      "aggregation": "quadratic-store",
+      "calldata_bytes": 1700,
+      "case": "hop-scaling",
+      "edge_occurrences": 8,
+      "gas_per_unique_edge": 223731.0,
+      "gas_used": 223731,
+      "hops_per_path": 1,
+      "path_count": 8,
+      "relative_to": {
+        "erc20_transfer": 4.384389268847126,
+        "erc20_transfer_from": 4.167709846876048,
+        "escrow_payment": 1.4403963277236265,
+        "native_transfer": 10.653857142857143
+      },
+      "unique_edges": 1
+    },
+    {
+      "aggregation": "quadratic-store",
+      "calldata_bytes": 388,
+      "case": "hop-scaling",
+      "edge_occurrences": 2,
+      "gas_per_unique_edge": 123900.5,
+      "gas_used": 247801,
+      "hops_per_path": 2,
+      "path_count": 1,
+      "relative_to": {
+        "erc20_transfer": 4.8560818358188484,
+        "erc20_transfer_from": 4.616091054729704,
+        "escrow_payment": 1.5953607251844508,
+        "native_transfer": 11.80004761904762
+      },
+      "unique_edges": 2
+    },
+    {
+      "aggregation": "quadratic-store",
+      "calldata_bytes": 1060,
+      "case": "hop-scaling",
+      "edge_occurrences": 8,
+      "gas_per_unique_edge": 77986.0,
+      "gas_used": 623888,
+      "hops_per_path": 2,
+      "path_count": 4,
+      "relative_to": {
+        "erc20_transfer": 12.226145917027573,
+        "erc20_transfer_from": 11.621921686971424,
+        "escrow_payment": 4.016635978522591,
+        "native_transfer": 29.708952380952383
+      },
+      "unique_edges": 8
+    },
+    {
+      "aggregation": "quadratic-store",
+      "calldata_bytes": 1956,
+      "case": "hop-scaling",
+      "edge_occurrences": 16,
+      "gas_per_unique_edge": 71532.9375,
+      "gas_used": 1144527,
+      "hops_per_path": 2,
+      "path_count": 8,
+      "relative_to": {
+        "erc20_transfer": 22.428952164455506,
+        "erc20_transfer_from": 21.32049849111434,
+        "escrow_payment": 7.368547442153921,
+        "native_transfer": 54.501285714285714
+      },
+      "unique_edges": 16
+    },
+    {
+      "aggregation": "quadratic-store",
+      "calldata_bytes": 452,
+      "case": "hop-scaling",
+      "edge_occurrences": 4,
+      "gas_per_unique_edge": 92769.5,
+      "gas_used": 371078,
+      "hops_per_path": 4,
+      "path_count": 1,
+      "relative_to": {
+        "erc20_transfer": 7.271904211330812,
+        "erc20_transfer_from": 6.912521888156179,
+        "escrow_payment": 2.3890269497701606,
+        "native_transfer": 17.670380952380953
+      },
+      "unique_edges": 4
+    },
+    {
+      "aggregation": "quadratic-store",
+      "calldata_bytes": 1316,
+      "case": "hop-scaling",
+      "edge_occurrences": 16,
+      "gas_per_unique_edge": 71007.9375,
+      "gas_used": 1136127,
+      "hops_per_path": 4,
+      "path_count": 4,
+      "relative_to": {
+        "erc20_transfer": 22.264339885163338,
+        "erc20_transfer_from": 21.164021459707165,
+        "escrow_payment": 7.314467635811133,
+        "native_transfer": 54.101285714285716
+      },
+      "unique_edges": 16
+    },
+    {
+      "aggregation": "quadratic-store",
+      "calldata_bytes": 2468,
+      "case": "hop-scaling",
+      "edge_occurrences": 32,
+      "gas_per_unique_edge": 69371.75,
+      "gas_used": 2219896,
+      "hops_per_path": 4,
+      "path_count": 8,
+      "relative_to": {
+        "erc20_transfer": 43.502635756138666,
+        "erc20_transfer_from": 41.35270668007898,
+        "escrow_payment": 14.291850688229916,
+        "native_transfer": 105.70933333333333
+      },
+      "unique_edges": 32
+    },
+    {
+      "aggregation": "quadratic-store",
+      "calldata_bytes": 580,
+      "case": "hop-scaling",
+      "edge_occurrences": 8,
+      "gas_per_unique_edge": 77903.5,
+      "gas_used": 623228,
+      "hops_per_path": 8,
+      "path_count": 1,
+      "relative_to": {
+        "erc20_transfer": 12.213212095083188,
+        "erc20_transfer_from": 11.609627063075147,
+        "escrow_payment": 4.012386850881372,
+        "native_transfer": 29.67752380952381
+      },
+      "unique_edges": 8
+    },
+    {
+      "aggregation": "quadratic-store",
+      "calldata_bytes": 1828,
+      "case": "hop-scaling",
+      "edge_occurrences": 32,
+      "gas_per_unique_edge": 68970.25,
+      "gas_used": 2207048,
+      "hops_per_path": 8,
+      "path_count": 4,
+      "relative_to": {
+        "erc20_transfer": 43.250857355621314,
+        "erc20_transfer_from": 41.113371334898105,
+        "escrow_payment": 14.209134336814184,
+        "native_transfer": 105.0975238095238
+      },
+      "unique_edges": 32
+    },
+    {
+      "aggregation": "quadratic-store",
+      "calldata_bytes": 3492,
+      "case": "hop-scaling",
+      "edge_occurrences": 64,
+      "gas_per_unique_edge": 70751.328125,
+      "gas_used": 4528085,
+      "hops_per_path": 8,
+      "path_count": 8,
+      "relative_to": {
+        "erc20_transfer": 88.73552293793725,
+        "erc20_transfer_from": 84.3501546142096,
+        "escrow_payment": 29.152138083772194,
+        "native_transfer": 215.62309523809523
+      },
+      "unique_edges": 64
+    },
+    {
+      "aggregation": "quadratic-store",
+      "calldata_bytes": 452,
+      "case": "unique",
+      "edge_occurrences": 4,
+      "gas_per_unique_edge": 92769.5,
+      "gas_used": 371078,
+      "hops_per_path": 4,
+      "path_count": 1,
+      "relative_to": {
+        "erc20_transfer": 7.271904211330812,
+        "erc20_transfer_from": 6.912521888156179,
+        "escrow_payment": 2.3890269497701606,
+        "native_transfer": 17.670380952380953
+      },
+      "unique_edges": 4
+    },
+    {
+      "aggregation": "quadratic-store",
+      "calldata_bytes": 452,
+      "case": "overlap",
+      "edge_occurrences": 4,
+      "gas_per_unique_edge": 92769.5,
+      "gas_used": 371078,
+      "hops_per_path": 4,
+      "path_count": 1,
+      "relative_to": {
+        "erc20_transfer": 7.271904211330812,
+        "erc20_transfer_from": 6.912521888156179,
+        "escrow_payment": 2.3890269497701606,
+        "native_transfer": 17.670380952380953
+      },
+      "unique_edges": 4
+    },
+    {
+      "aggregation": "quadratic-store",
+      "calldata_bytes": 740,
+      "case": "unique",
+      "edge_occurrences": 8,
+      "gas_per_unique_edge": 77692.25,
+      "gas_used": 621538,
+      "hops_per_path": 4,
+      "path_count": 2,
+      "relative_to": {
+        "erc20_transfer": 12.180093672225597,
+        "erc20_transfer_from": 11.578145374613465,
+        "escrow_payment": 4.001506508890977,
+        "native_transfer": 29.59704761904762
+      },
+      "unique_edges": 8
+    },
+    {
+      "aggregation": "quadratic-store",
+      "calldata_bytes": 740,
+      "case": "overlap",
+      "edge_occurrences": 8,
+      "gas_per_unique_edge": 96458.0,
+      "gas_used": 385832,
+      "hops_per_path": 4,
+      "path_count": 2,
+      "relative_to": {
+        "erc20_transfer": 7.561033921887554,
+        "erc20_transfer_from": 7.187362616892068,
+        "escrow_payment": 2.484014266767959,
+        "native_transfer": 18.37295238095238
+      },
+      "unique_edges": 4
+    },
+    {
+      "aggregation": "quadratic-store",
+      "calldata_bytes": 1316,
+      "case": "unique",
+      "edge_occurrences": 16,
+      "gas_per_unique_edge": 71007.9375,
+      "gas_used": 1136127,
+      "hops_per_path": 4,
+      "path_count": 4,
+      "relative_to": {
+        "erc20_transfer": 22.264339885163338,
+        "erc20_transfer_from": 21.164021459707165,
+        "escrow_payment": 7.314467635811133,
+        "native_transfer": 54.101285714285716
+      },
+      "unique_edges": 16
+    },
+    {
+      "aggregation": "quadratic-store",
+      "calldata_bytes": 1316,
+      "case": "overlap",
+      "edge_occurrences": 16,
+      "gas_per_unique_edge": 103835.75,
+      "gas_used": 415343,
+      "hops_per_path": 4,
+      "path_count": 4,
+      "relative_to": {
+        "erc20_transfer": 8.139352133100786,
+        "erc20_transfer_from": 7.73709995901792,
+        "escrow_payment": 2.6740082149801063,
+        "native_transfer": 19.778238095238095
+      },
+      "unique_edges": 4
+    },
+    {
+      "aggregation": "quadratic-store",
+      "calldata_bytes": 2468,
+      "case": "unique",
+      "edge_occurrences": 32,
+      "gas_per_unique_edge": 69371.75,
+      "gas_used": 2219896,
+      "hops_per_path": 4,
+      "path_count": 8,
+      "relative_to": {
+        "erc20_transfer": 43.502635756138666,
+        "erc20_transfer_from": 41.35270668007898,
+        "escrow_payment": 14.291850688229916,
+        "native_transfer": 105.70933333333333
+      },
+      "unique_edges": 32
+    },
+    {
+      "aggregation": "quadratic-store",
+      "calldata_bytes": 2468,
+      "case": "overlap",
+      "edge_occurrences": 32,
+      "gas_per_unique_edge": 118645.0,
+      "gas_used": 474580,
+      "hops_per_path": 4,
+      "path_count": 8,
+      "relative_to": {
+        "erc20_transfer": 9.300201846009132,
+        "erc20_transfer_from": 8.840579710144928,
+        "escrow_payment": 3.055380296923889,
+        "native_transfer": 22.599047619047617
+      },
+      "unique_edges": 4
+    },
+    {
+      "aggregation": "quadratic-store",
+      "calldata_bytes": 580,
+      "case": "unique",
+      "edge_occurrences": 8,
+      "gas_per_unique_edge": 77920.0,
+      "gas_used": 623360,
+      "hops_per_path": 8,
+      "path_count": 1,
+      "relative_to": {
+        "erc20_transfer": 12.215798859472065,
+        "erc20_transfer_from": 11.612085987854401,
+        "escrow_payment": 4.013236676409616,
+        "native_transfer": 29.683809523809522
+      },
+      "unique_edges": 8
+    },
+    {
+      "aggregation": "quadratic-store",
+      "calldata_bytes": 580,
+      "case": "overlap",
+      "edge_occurrences": 8,
+      "gas_per_unique_edge": 77920.0,
+      "gas_used": 623360,
+      "hops_per_path": 8,
+      "path_count": 1,
+      "relative_to": {
+        "erc20_transfer": 12.215798859472065,
+        "erc20_transfer_from": 11.612085987854401,
+        "escrow_payment": 4.013236676409616,
+        "native_transfer": 29.683809523809522
+      },
+      "unique_edges": 8
+    },
+    {
+      "aggregation": "quadratic-store",
+      "calldata_bytes": 996,
+      "case": "unique",
+      "edge_occurrences": 16,
+      "gas_per_unique_edge": 71029.3125,
+      "gas_used": 1136469,
+      "hops_per_path": 8,
+      "path_count": 2,
+      "relative_to": {
+        "erc20_transfer": 22.27104195653452,
+        "erc20_transfer_from": 21.1703923102716,
+        "escrow_payment": 7.316669456497946,
+        "native_transfer": 54.11757142857143
+      },
+      "unique_edges": 16
+    },
+    {
+      "aggregation": "quadratic-store",
+      "calldata_bytes": 996,
+      "case": "overlap",
+      "edge_occurrences": 16,
+      "gas_per_unique_edge": 82175.125,
+      "gas_used": 657401,
+      "hops_per_path": 8,
+      "path_count": 2,
+      "relative_to": {
+        "erc20_transfer": 12.882890121303573,
+        "erc20_transfer_from": 12.24620915763198,
+        "escrow_payment": 4.232395091613768,
+        "native_transfer": 31.304809523809524
+      },
+      "unique_edges": 8
+    },
+    {
+      "aggregation": "quadratic-store",
+      "calldata_bytes": 1828,
+      "case": "unique",
+      "edge_occurrences": 32,
+      "gas_per_unique_edge": 68984.5,
+      "gas_used": 2207504,
+      "hops_per_path": 8,
+      "path_count": 4,
+      "relative_to": {
+        "erc20_transfer": 43.25979345078289,
+        "erc20_transfer_from": 41.12186580231735,
+        "escrow_payment": 14.212070097729935,
+        "native_transfer": 105.11923809523809
+      },
+      "unique_edges": 32
+    },
+    {
+      "aggregation": "quadratic-store",
+      "calldata_bytes": 1828,
+      "case": "overlap",
+      "edge_occurrences": 32,
+      "gas_per_unique_edge": 90683.75,
+      "gas_used": 725470,
+      "hops_per_path": 8,
+      "path_count": 4,
+      "relative_to": {
+        "erc20_transfer": 14.216817887867682,
+        "erc20_transfer_from": 13.514213330352819,
+        "escrow_payment": 4.670628227083682,
+        "native_transfer": 34.546190476190475
+      },
+      "unique_edges": 8
+    },
+    {
+      "aggregation": "quadratic-store",
+      "calldata_bytes": 3492,
+      "case": "unique",
+      "edge_occurrences": 64,
+      "gas_per_unique_edge": 70765.203125,
+      "gas_used": 4528973,
+      "hops_per_path": 8,
+      "path_count": 8,
+      "relative_to": {
+        "erc20_transfer": 88.75292480746242,
+        "erc20_transfer_from": 84.3666964718155,
+        "escrow_payment": 29.15785509187129,
+        "native_transfer": 215.66538095238096
+      },
+      "unique_edges": 64
+    },
+    {
+      "aggregation": "quadratic-store",
+      "calldata_bytes": 3492,
+      "case": "overlap",
+      "edge_occurrences": 64,
+      "gas_per_unique_edge": 107711.625,
+      "gas_used": 861693,
+      "hops_per_path": 8,
+      "path_count": 8,
+      "relative_to": {
+        "erc20_transfer": 16.88633914048874,
+        "erc20_transfer_from": 16.05180507432659,
+        "escrow_payment": 5.547641734159123,
+        "native_transfer": 41.033
+      },
+      "unique_edges": 8
+    }
+  ],
+  "note": "The matched primary E6 comparison runs canonical-commit, canonical-store, and quadratic-store from the same TrustRoot-enabled TrustRep bytecode on fresh Anvil deployments with identical route shapes, bounds, edge state, packed typed receipt metadata, token-transfer state, and event path. Canonical-store uses the same canonical Solidity tuple witness as canonical-commit but persists each unique load as one packed uint64,uint64,uint128 storage word and resolves from that table. Quadratic-store uses the same stored-load lifecycle while reconstructing aggregate loads in O(LU) time. The store baselines retain a zero-valued RouteCommitted event solely to match event gas, while their resolution ignores witness bytes. Current gas is receipt gas from uninstrumented route transactions under the same compiler, gas limit, and pre-state conventions. TrustRoot setup and receipt cleanup transactions are excluded from route-admission gas. The archived gas-baseline-v1 rows remain loadable only for provenance and are marked unmatched to the current TrustRoot semantics. GAS-0 baselines include a native EOA transfer, direct MockERC20 transfer and transferFrom states, and a minimal deadline-receipt ERC20 payment without trust routing. Failed rows are reported as rejected rather than successful gas measurements.",
+  "phase_gas_summaries": {
+    "canonical-commit": {
+      "admission_event": {
+        "count": 28,
+        "max": 2928.0,
+        "mean": 2926.6071428571427,
+        "min": 2926.0,
+        "p50": 2927.0,
+        "p95": 2927.6499999999996,
+        "p99": 2928.0
+      },
+      "edge_updates_and_receipt_loads": {
+        "count": 28,
+        "max": 2100091.0,
+        "mean": 484246.9285714286,
+        "min": 33123.0,
+        "p50": 262786.0,
+        "p95": 1732630.1999999986,
+        "p99": 2100091.0
+      },
+      "headers": {
+        "count": 28,
+        "max": 18152.0,
+        "mean": 12544.0,
+        "min": 8338.0,
+        "p50": 12544.0,
+        "p95": 18152.0,
+        "p99": 18152.0
+      },
+      "receipt_storage": {
+        "count": 28,
+        "max": 99739.0,
+        "mean": 82274.32142857143,
+        "min": 77401.0,
+        "p50": 79881.0,
+        "p95": 95765.79999999999,
+        "p99": 99739.0
+      },
+      "route_validation": {
+        "count": 28,
+        "max": 362012.0,
+        "mean": 97092.21428571429,
+        "min": 6044.0,
+        "p50": 61110.0,
+        "p95": 301395.1499999998,
+        "p99": 362012.0
+      },
+      "token_transfer": {
+        "count": 28,
+        "max": 15838.0,
+        "mean": 15836.75,
+        "min": 15836.0,
+        "p50": 15837.0,
+        "p95": 15837.65,
+        "p99": 15838.0
+      }
+    },
+    "canonical-store": {
+      "admission_event": {
+        "count": 28,
+        "max": 2768.0,
+        "mean": 2763.714285714286,
+        "min": 2762.0,
+        "p50": 2763.0,
+        "p95": 2766.9500000000003,
+        "p99": 2768.0
+      },
+      "edge_updates_and_receipt_loads": {
+        "count": 28,
+        "max": 2079771.0,
+        "mean": 479435.28571428574,
+        "min": 32641.0,
+        "p50": 260100.0,
+        "p95": 1715836.7999999986,
+        "p99": 2079771.0
+      },
+      "headers": {
+        "count": 28,
+        "max": 18148.0,
+        "mean": 12540.0,
+        "min": 8334.0,
+        "p50": 12540.0,
+        "p95": 18148.0,
+        "p99": 18148.0
+      },
+      "receipt_storage": {
+        "count": 28,
+        "max": 100165.0,
+        "mean": 82106.07142857143,
+        "min": 77077.0,
+        "p50": 79630.0,
+        "p95": 96050.39999999998,
+        "p99": 100165.0
+      },
+      "route_validation": {
+        "count": 28,
+        "max": 824753.0,
+        "mean": 154342.7142857143,
+        "min": 3569.0,
+        "p50": 69157.0,
+        "p95": 640098.2499999992,
+        "p99": 824753.0
+      },
+      "token_transfer": {
+        "count": 28,
+        "max": 15839.0,
+        "mean": 15835.035714285714,
+        "min": 15833.0,
+        "p50": 15835.0,
+        "p95": 15838.3,
+        "p99": 15839.0
+      }
+    },
+    "quadratic-store": {
+      "admission_event": {
+        "count": 28,
+        "max": 2768.0,
+        "mean": 2763.714285714286,
+        "min": 2762.0,
+        "p50": 2763.0,
+        "p95": 2766.9500000000003,
+        "p99": 2768.0
+      },
+      "edge_updates_and_receipt_loads": {
+        "count": 28,
+        "max": 2079771.0,
+        "mean": 479435.28571428574,
+        "min": 32641.0,
+        "p50": 260100.0,
+        "p95": 1715836.7999999986,
+        "p99": 2079771.0
+      },
+      "headers": {
+        "count": 28,
+        "max": 18148.0,
+        "mean": 12540.0,
+        "min": 8334.0,
+        "p50": 12540.0,
+        "p95": 18148.0,
+        "p99": 18148.0
+      },
+      "receipt_storage": {
+        "count": 28,
+        "max": 100165.0,
+        "mean": 82106.07142857143,
+        "min": 77077.0,
+        "p50": 79630.0,
+        "p95": 96050.39999999998,
+        "p99": 100165.0
+      },
+      "route_validation": {
+        "count": 28,
+        "max": 824753.0,
+        "mean": 154342.7142857143,
+        "min": 3569.0,
+        "p50": 69157.0,
+        "p95": 640098.2499999992,
+        "p99": 824753.0
+      },
+      "token_transfer": {
+        "count": 28,
+        "max": 15839.0,
+        "mean": 15835.035714285714,
+        "min": 15833.0,
+        "p50": 15835.0,
+        "p95": 15838.3,
+        "p99": 15839.0
+      }
+    }
+  },
+  "phase_profile_enabled": true,
+  "pre_gas123_baseline": {
+    "enabled": false
+  },
+  "pre_gas123_representative_operations": {},
+  "production_method": "canonical-commit",
+  "reported_methods": [
+    "canonical-commit",
+    "canonical-store",
+    "quadratic-store"
+  ],
+  "representative_operations": {
+    "deployment": {
+      "gas_used": 4695821
+    },
+    "oversized_route_rejection": {
+      "calldata_bytes": 3076,
+      "end_to_end_latency_ms": 154.546,
+      "gas_used": 55180,
+      "status": false,
+      "wasted_gas": 55180
+    },
+    "provider_join": {
+      "calldata_bytes": 100,
+      "end_to_end_latency_ms": 151.70600000000002,
+      "gas_used": 121676,
+      "status": true,
+      "wasted_gas": 0
+    },
+    "provider_join_budget_authorization": {
+      "calldata_bytes": 68,
+      "end_to_end_latency_ms": 127.964,
+      "gas_used": 52265,
+      "status": true,
+      "wasted_gas": 0
+    },
+    "receiver_feedback_negative": {
+      "calldata_bytes": 164,
+      "end_to_end_latency_ms": 142.959,
+      "gas_used": 48116,
+      "status": true,
+      "wasted_gas": 0
+    },
+    "receiver_feedback_neutral": {
+      "calldata_bytes": 164,
+      "end_to_end_latency_ms": 150.809,
+      "gas_used": 39662,
+      "status": true,
+      "wasted_gas": 0
+    },
+    "receiver_feedback_positive": {
+      "calldata_bytes": 164,
+      "end_to_end_latency_ms": 141.371,
+      "gas_used": 39650,
+      "status": true,
+      "wasted_gas": 0
+    },
+    "receiver_timeout_resolution": {
+      "calldata_bytes": 132,
+      "end_to_end_latency_ms": 132.18099999999998,
+      "gas_used": 34814,
+      "status": true,
+      "wasted_gas": 0
+    },
+    "register": {
+      "calldata_bytes": 100,
+      "end_to_end_latency_ms": 151.915,
+      "gas_used": 100261,
+      "status": true,
+      "wasted_gas": 0
+    },
+    "seed_activation_feedback": {
+      "calldata_bytes": 164,
+      "end_to_end_latency_ms": 127.09400000000001,
+      "gas_used": 96553,
+      "status": true,
+      "wasted_gas": 0
+    },
+    "seed_payment_admission": {
+      "calldata_bytes": 132,
+      "distinct_owners": true,
+      "end_to_end_latency_ms": 149.76700000000002,
+      "gas_used": 161345,
+      "receiver_balance_delta": 10,
+      "status": true,
+      "wasted_gas": 0
+    },
+    "sender_feedback_negative": {
+      "calldata_bytes": 228,
+      "end_to_end_latency_ms": 142.546,
+      "gas_used": 48831,
+      "status": true,
+      "wasted_gas": 0
+    },
+    "sender_feedback_neutral": {
+      "calldata_bytes": 228,
+      "end_to_end_latency_ms": 137.313,
+      "gas_used": 50384,
+      "status": true,
+      "wasted_gas": 0
+    },
+    "sender_feedback_positive": {
+      "calldata_bytes": 228,
+      "end_to_end_latency_ms": 138.52700000000002,
+      "gas_used": 59666,
+      "status": true,
+      "wasted_gas": 0
+    },
+    "sender_timeout_resolution": {
+      "calldata_bytes": 196,
+      "end_to_end_latency_ms": 145.535,
+      "gas_used": 43998,
+      "status": true,
+      "wasted_gas": 0
+    }
+  },
+  "route_gas": {
+    "count": 84,
+    "max": 4528973.0,
+    "mean": 972509.7619047619,
+    "min": 168807.0,
+    "p50": 626381.0,
+    "p95": 2684734.4000000004,
+    "p99": 4528235.96
+  },
+  "route_measurements": 84,
+  "successful_route_gas": {
+    "count": 84,
+    "max": 4528973.0,
+    "mean": 972509.7619047619,
+    "min": 168807.0,
+    "p50": 626381.0,
+    "p95": 2684734.4000000004,
+    "p99": 4528235.96
+  },
+  "successful_route_measurements": 84,
+  "transaction_gas_budget": 10000000
+}

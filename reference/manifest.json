@@ -1,0 +1,6 @@
+{
+  "schema": "trustweir-plot-inputs/v1",
+  "selected": ["e1","e2","e3","e4","e5","e6","e7","e8"],
+  "seeds": [2027],
+  "description": "Selected plot inputs from multiple runs. See RESULTS.md for provenance. This directory is not a completed experiment run."
+}

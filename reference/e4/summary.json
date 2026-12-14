@@ -1,0 +1,13 @@
+{
+  "bound_held": true,
+  "elapsed_seconds": 52.70991173200309,
+  "maximum_h_max": 16,
+  "maximum_measured_amplification": 15.0,
+  "measurements": 79,
+  "note": "Every row starts from capacity created one-for-one by a prior positively resolved adversarial-to-honest payment and charges that gross payment expenditure to the preparation prefix. The attack receiver is assigned to the adversarial region, so the attacking payment is not another adversarial-to-honest outlay. Synthetic rows attain the tight H_max-1 construction. Ethereum-derived rows select high-outdegree attackers, choose an ingress with the deepest reachable bounded continuation, and vary the paid ingress amount while preserving the downstream topology.",
+  "observed_attacker_count": 5,
+  "observed_bound_held": true,
+  "observed_measurements": 55,
+  "synthetic_bound_held": true,
+  "synthetic_measurements": 24
+}

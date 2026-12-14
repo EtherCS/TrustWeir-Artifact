@@ -1,0 +1,361 @@
+{
+  "aggregation_methods": [
+    "canonical",
+    "quadratic"
+  ],
+  "aggregation_summaries": {
+    "canonical": {
+      "calldata_bytes": {
+        "count": 28,
+        "max": 14212.0,
+        "mean": 4474.857142857143,
+        "min": 772.0,
+        "p50": 3076.0,
+        "p95": 12330.399999999992,
+        "p99": 14212.0
+      },
+      "failed_route_measurements": 0,
+      "route_gas": {
+        "count": 28,
+        "max": 5790748.0,
+        "mean": 1499633.5357142857,
+        "min": 278071.0,
+        "p50": 892182.0,
+        "p95": 4810598.299999996,
+        "p99": 5790093.5200000005
+      },
+      "route_measurements": 28,
+      "successful_route_gas": {
+        "count": 28,
+        "max": 5790748.0,
+        "mean": 1499633.5357142857,
+        "min": 278071.0,
+        "p50": 892182.0,
+        "p95": 4810598.299999996,
+        "p99": 5790093.5200000005
+      },
+      "successful_route_measurements": 28
+    },
+    "quadratic": {
+      "calldata_bytes": {
+        "count": 28,
+        "max": 3492.0,
+        "mean": 1438.2857142857142,
+        "min": 356.0,
+        "p50": 1188.0,
+        "p95": 3492.0,
+        "p99": 3492.0
+      },
+      "failed_route_measurements": 0,
+      "route_gas": {
+        "count": 28,
+        "max": 6034679.0,
+        "mean": 1515829.392857143,
+        "min": 273134.0,
+        "p50": 880186.0,
+        "p95": 4980470.549999996,
+        "p99": 6034439.24
+      },
+      "route_measurements": 28,
+      "successful_route_gas": {
+        "count": 28,
+        "max": 6034679.0,
+        "mean": 1515829.392857143,
+        "min": 273134.0,
+        "p50": 880186.0,
+        "p95": 4980470.549999996,
+        "p99": 6034439.24
+      },
+      "successful_route_measurements": 28
+    }
+  },
+  "comparison_h_max": [
+    4,
+    8
+  ],
+  "comparison_k_max": [
+    1,
+    4,
+    8
+  ],
+  "elapsed_seconds": 144.51653416800036,
+  "end_to_end_latency_ms": {
+    "count": 68,
+    "max": 172.79,
+    "mean": 71.85320588235294,
+    "min": 66.25699999999999,
+    "p50": 68.81700000000001,
+    "p95": 80.37895,
+    "p99": 128.2845799999999
+  },
+  "failed_route_measurements": 0,
+  "latency_definition": "RPC request start through receipt finalization; includes client/RPC submission and local Anvil mining time.",
+  "max_hops": 8,
+  "max_paths": 8,
+  "max_unique_edges": 64,
+  "maximum_configured_witness": {
+    "aggregation": "canonical",
+    "calldata_bytes": 14212,
+    "case": "unique",
+    "edge_occurrences": 64,
+    "end_to_end_latency_ms": 74.45100000000001,
+    "gas_profile": {
+      "checkpoints": {
+        "gas_after_admission_event": 4203875,
+        "gas_after_edge_updates": 4222637,
+        "gas_after_headers": 9890549,
+        "gas_after_receipt": 9422451,
+        "gas_after_route_validation": 9539490,
+        "gas_after_token_transfer": 4206806,
+        "gas_start": 9908395
+      },
+      "phase_gas": {
+        "admission_event": 2931,
+        "edge_updates_and_receipt_loads": 5199814,
+        "headers": 17846,
+        "receipt_storage": 117039,
+        "route_validation": 351059,
+        "token_transfer": 15831
+      },
+      "profile_event_excluded": true,
+      "transaction_id": 54
+    },
+    "gas_used": 5790748,
+    "hops_per_path": 8,
+    "path_count": 8,
+    "profile_gas_used": 5793780,
+    "profile_status": true,
+    "revert_cause": null,
+    "status": true,
+    "unique_edges": 64
+  },
+  "maximum_configured_witness_within_budget": true,
+  "maximum_measured_route_gas": 6034679,
+  "maximum_successful_route_gas": 6034679,
+  "note": "Gas is receipt gas from uninstrumented route transactions executed on separate temporary Anvil chains with identical bounds and gas limits. Canonical and quadratic methods use identical route workloads; the quadratic baseline accepts paths without auxiliary aggregation metadata. Setup transactions are excluded from route gas, and failed rows are reported as rejected rather than successful gas measurements. When phase_profile_enabled is true, each successful route is replayed after neutral feedback through an Anvil-only profiled entry point; phase values are gasleft deltas and exclude the diagnostic profile event itself.",
+  "phase_gas_summaries": {
+    "canonical": {
+      "admission_event": {
+        "count": 28,
+        "max": 2931.0,
+        "mean": 2927.3928571428573,
+        "min": 2926.0,
+        "p50": 2927.0,
+        "p95": 2930.3,
+        "p99": 2931.0
+      },
+      "edge_updates_and_receipt_loads": {
+        "count": 28,
+        "max": 5199814.0,
+        "mean": 1215462.5357142857,
+        "min": 103116.0,
+        "p50": 669388.0,
+        "p95": 4293710.199999996,
+        "p99": 5199814.0
+      },
+      "headers": {
+        "count": 28,
+        "max": 17846.0,
+        "mean": 12374.0,
+        "min": 8270.0,
+        "p50": 12374.0,
+        "p95": 17846.0,
+        "p99": 17846.0
+      },
+      "receipt_storage": {
+        "count": 28,
+        "max": 117039.0,
+        "mean": 117038.07142857143,
+        "min": 117037.0,
+        "p50": 117038.0,
+        "p95": 117039.0,
+        "p99": 117039.0
+      },
+      "route_validation": {
+        "count": 28,
+        "max": 351059.0,
+        "mean": 94560.96428571429,
+        "min": 5864.0,
+        "p50": 60075.0,
+        "p95": 293793.74999999977,
+        "p99": 351059.0
+      },
+      "token_transfer": {
+        "count": 28,
+        "max": 15831.0,
+        "mean": 15830.42857142857,
+        "min": 15830.0,
+        "p50": 15830.0,
+        "p95": 15831.0,
+        "p99": 15831.0
+      }
+    },
+    "quadratic": {
+      "admission_event": {
+        "count": 28,
+        "max": 2771.0,
+        "mean": 2764.8214285714284,
+        "min": 2762.0,
+        "p50": 2764.0,
+        "p95": 2769.6,
+        "p99": 2771.0
+      },
+      "edge_updates_and_receipt_loads": {
+        "count": 28,
+        "max": 5179912.0,
+        "mean": 1210697.8214285714,
+        "min": 102632.0,
+        "p50": 666702.0,
+        "p95": 4277219.999999996,
+        "p99": 5179912.0
+      },
+      "headers": {
+        "count": 28,
+        "max": 17842.0,
+        "mean": 12370.0,
+        "min": 8266.0,
+        "p50": 12370.0,
+        "p95": 17842.0,
+        "p99": 17842.0
+      },
+      "receipt_storage": {
+        "count": 28,
+        "max": 117051.0,
+        "mean": 117041.28571428571,
+        "min": 117038.0,
+        "p50": 117040.0,
+        "p95": 117049.25,
+        "p99": 117051.0
+      },
+      "route_validation": {
+        "count": 28,
+        "max": 665847.0,
+        "mean": 129716.0,
+        "min": 3570.0,
+        "p50": 66098.0,
+        "p95": 524630.7499999994,
+        "p99": 665847.0
+      },
+      "token_transfer": {
+        "count": 28,
+        "max": 15830.0,
+        "mean": 15827.75,
+        "min": 15827.0,
+        "p50": 15828.0,
+        "p95": 15829.650000000001,
+        "p99": 15830.0
+      }
+    }
+  },
+  "phase_profile_enabled": true,
+  "representative_operations": {
+    "deployment": {
+      "gas_used": 3313845
+    },
+    "join": {
+      "calldata_bytes": 100,
+      "end_to_end_latency_ms": 67.911,
+      "gas_used": 254332,
+      "status": true,
+      "wasted_gas": 0
+    },
+    "oversized_route_rejection": {
+      "calldata_bytes": 3076,
+      "end_to_end_latency_ms": 77.296,
+      "gas_used": 55180,
+      "status": false,
+      "wasted_gas": 55180
+    },
+    "receiver_feedback_negative": {
+      "calldata_bytes": 100,
+      "end_to_end_latency_ms": 68.31099999999999,
+      "gas_used": 56329,
+      "status": true,
+      "wasted_gas": 0
+    },
+    "receiver_feedback_neutral": {
+      "calldata_bytes": 100,
+      "end_to_end_latency_ms": 69.604,
+      "gas_used": 40850,
+      "status": true,
+      "wasted_gas": 0
+    },
+    "receiver_feedback_positive": {
+      "calldata_bytes": 100,
+      "end_to_end_latency_ms": 67.30999999999999,
+      "gas_used": 40838,
+      "status": true,
+      "wasted_gas": 0
+    },
+    "register": {
+      "calldata_bytes": 100,
+      "end_to_end_latency_ms": 68.15599999999999,
+      "gas_used": 99964,
+      "status": true,
+      "wasted_gas": 0
+    },
+    "sender_feedback_negative": {
+      "calldata_bytes": 100,
+      "end_to_end_latency_ms": 68.868,
+      "gas_used": 61172,
+      "status": true,
+      "wasted_gas": 0
+    },
+    "sender_feedback_neutral": {
+      "calldata_bytes": 100,
+      "end_to_end_latency_ms": 69.22,
+      "gas_used": 62788,
+      "status": true,
+      "wasted_gas": 0
+    },
+    "sender_feedback_positive": {
+      "calldata_bytes": 100,
+      "end_to_end_latency_ms": 67.997,
+      "gas_used": 75482,
+      "status": true,
+      "wasted_gas": 0
+    },
+    "timeout_resolution": {
+      "calldata_bytes": 36,
+      "end_to_end_latency_ms": 68.72699999999999,
+      "gas_used": 60635,
+      "status": true,
+      "wasted_gas": 0
+    },
+    "withdrawal_finalization": {
+      "calldata_bytes": 36,
+      "end_to_end_latency_ms": 67.677,
+      "gas_used": 100893,
+      "status": true,
+      "wasted_gas": 0
+    },
+    "withdrawal_request": {
+      "calldata_bytes": 100,
+      "end_to_end_latency_ms": 68.68299999999999,
+      "gas_used": 174289,
+      "status": true,
+      "wasted_gas": 0
+    }
+  },
+  "route_gas": {
+    "count": 56,
+    "max": 6034679.0,
+    "mean": 1507731.4642857143,
+    "min": 273134.0,
+    "p50": 889963.5,
+    "p95": 5788930.0,
+    "p99": 6034190.6
+  },
+  "route_measurements": 56,
+  "successful_route_gas": {
+    "count": 56,
+    "max": 6034679.0,
+    "mean": 1507731.4642857143,
+    "min": 273134.0,
+    "p50": 889963.5,
+    "p95": 5788930.0,
+    "p99": 6034190.6
+  },
+  "successful_route_measurements": 56,
+  "transaction_gas_budget": 10000000
+}

@@ -1,0 +1,21 @@
+{
+  "all_receipts_finalized": true,
+  "all_routed_reservations_resolved": true,
+  "batch_size": 4,
+  "elapsed_seconds": 11.017449184320867,
+  "end_to_end_latency_ms": {
+    "count": 11,
+    "max": 256.251,
+    "mean": 151.32818181818183,
+    "min": 131.447,
+    "p50": 141.476,
+    "p95": 201.59449999999998,
+    "p99": 245.3197
+  },
+  "failed_bootstrap_direct_capacity_not_created": true,
+  "latency_definition": "RPC request start through receipt finalization for recorded Anvil operations.",
+  "note": "Every scenario executes against TrustRep on Anvil. Chain time is advanced only to cross the configured feedback deadline. Timeout calls explicitly name one unresolved role, and bounded batches count role resolutions rather than receipts.",
+  "role_resolutions_per_fully_withheld_receipt": 2,
+  "scenarios": 6,
+  "successful_seed_capacity_preserved": true
+}

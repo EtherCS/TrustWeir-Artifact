@@ -1,0 +1,83 @@
+{
+  "agents_per_owner": {
+    "count": 1055,
+    "max": 678.0,
+    "mean": 7.555450236966824,
+    "min": 1.0,
+    "p50": 2.0,
+    "p95": 21.0,
+    "p99": 67.30000000000018
+  },
+  "aggregated_transactions": 12527,
+  "data_quality": {
+    "excluded": {
+      "transactions": 478552,
+      "value_wei": 11154576637230496105903
+    },
+    "input": {
+      "transactions": 491079,
+      "value_wei": 11323870495612749502069
+    },
+    "owner_to_owner_candidates": {
+      "transactions": 34507,
+      "value_wei": 173399843595478258089
+    },
+    "retained": {
+      "transactions": 12527,
+      "value_wei": 169293858382253396166
+    },
+    "retained_with_unknown_execution_status": 0
+  },
+  "directed_edges": 1628,
+  "edge_capacity_wei": {
+    "count": 1628,
+    "max": 1.2008361900036168e+19,
+    "mean": 1.0398885650015565e+17,
+    "min": 6024041061404.0,
+    "p50": 4937008661100028.0,
+    "p95": 2.54e+17,
+    "p99": 1.609244138894861e+18
+  },
+  "elapsed_seconds": 0.16042460897006094,
+  "in_degree": {
+    "count": 1055,
+    "max": 52.0,
+    "mean": 1.543127962085308,
+    "min": 0.0,
+    "p50": 1.0,
+    "p95": 5.0,
+    "p99": 10.460000000000036
+  },
+  "largest_strong_component_vertices": 105,
+  "largest_weak_component_vertices": 213,
+  "out_degree": {
+    "count": 1055,
+    "max": 212.0,
+    "mean": 1.543127962085308,
+    "min": 0.0,
+    "p50": 1.0,
+    "p95": 5.0,
+    "p99": 10.0
+  },
+  "owners_with_multiple_agents": 611,
+  "owners_with_multiple_agents_fraction": 0.5791469194312796,
+  "reciprocal_directed_edge_fraction": 0.414004914004914,
+  "strong_components": 752,
+  "total_value_wei": 169293858382253396166,
+  "transactions_per_edge": {
+    "count": 1628,
+    "max": 879.0,
+    "mean": 7.694717444717445,
+    "min": 1.0,
+    "p50": 2.0,
+    "p95": 38.0,
+    "p99": 68.0
+  },
+  "transactions_touching_multiagent_owner_fraction": 0.7163726351081664,
+  "unavailable_fields": [
+    "internal-call classification"
+  ],
+  "value_touching_multiagent_owner_fraction": 0.6221629428074901,
+  "vertices": 1055,
+  "weak_components": 137
+}

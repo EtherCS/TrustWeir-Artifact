@@ -1,0 +1,91 @@
+{
+  "schema": "trustweir-experiment-config/v1",
+  "seeds": [2027],
+  "graph": "dataset/scripts/json/owner_to_owner_interaction_graph.json",
+  "quality_report": "dataset/scripts/json/owner_to_owner_data_quality_report.json",
+  "e1": {},
+  "e2": {
+    "queries": 100,
+    "h_max": [2, 4, 6, 8, 10],
+    "k_max": [1, 2, 4, 8],
+    "out_degree": 6,
+    "synthetic_sizes": [128, 512, 1024, 2048, 4096, 8192],
+    "synthetic_query_amount": 50,
+    "utility_algorithm": "capacity-scaling",
+    "pathfinder_algorithms": ["capacity-scaling", "unscaled-bfs", "repeated-widest"],
+    "observed_algorithm_k_max": 4
+  },
+  "e3": {
+    "sybil_counts": [1, 10, 100, 1000, 10000],
+    "cut_capacities": [1, 10, 100, 1000],
+    "observed_topology": {
+      "enabled": true,
+      "region_size": 8,
+      "region_count": 5,
+      "internal_capacity_multiplier": 2
+    }
+  },
+  "e4": {
+    "h_max": [2, 3, 4, 6, 8, 16],
+    "gross_payment_expenditures": [1, 10, 100, 1000],
+    "observed_expenditure_multipliers": [1.0, 1.25, 1.5, 1.75, 2.0],
+    "observed_topology": {
+      "enabled": true,
+      "attacker_count": 5
+    }
+  },
+  "e5": {
+    "edge_budgets": [1, 2, 5, 10, 20, 50],
+    "edge_budget_fractions": [0.001, 0.005, 0.01, 0.02, 0.05],
+    "synthetic_sizes": [128, 256, 512, 1024, 2048],
+    "out_degree": 6,
+    "random_trials": 20
+  },
+  "e6": {
+    "port": 8650,
+    "max_hops": 8,
+    "max_paths": 8,
+    "max_unique_edges": 64,
+    "comparison_k_max": [1, 4, 8],
+    "comparison_h_max": [4, 8],
+    "aggregation_methods": ["canonical-commit", "canonical-store", "quadratic-store"],
+    "route_amount": 10,
+    "baseline_enabled": true,
+    "baseline_token_amount": 10,
+    "baseline_native_amount_wei": 1,
+    "baseline_escrow_timeout": 2,
+    "pre_gas123_baseline": {
+      "enabled": false,
+      "directory": "experiments/baselines/gas-v1/e6",
+      "tag": "gas-baseline-v1"
+    },
+    "profile_gas": true,
+    "transaction_gas_budget": 10000000
+  },
+  "e7": {
+    "offered_loads": [200, 400, 800, 1600],
+    "indexer_lags": [0, 1, 2, 4],
+    "blocks": 50,
+    "groups": 8,
+    "parallel_paths": 8,
+    "path_capacity": 1000,
+    "feedback_delay_blocks": 2,
+    "max_hops": 6,
+    "max_paths": 8,
+    "synthetic_sizes": [128, 512, 1024, 2048],
+    "out_degree": 6,
+    "synthetic_capacity_min": 1000,
+    "synthetic_capacity_max": 10000,
+    "transaction_values": [5, 10, 20, 40, 80],
+    "contention_transaction_value": 10,
+    "value_sweep_offered_load": 1600,
+    "value_sweep_indexer_lag": 4,
+    "progress": true,
+    "progress_interval_blocks": 5
+  },
+  "e8": {
+    "port": 8651,
+    "feedback_timeout": 2,
+    "batch_size": 4
+  }
+}

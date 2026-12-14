@@ -1,0 +1,33 @@
+[profile.default]
+src = "contracts/src"
+test = "contracts/test"
+script = "contracts/script"
+out = "out"
+cache_path = "cache"
+libs = []
+solc_version = "0.8.35"
+auto_detect_solc = false
+evm_version = "cancun"
+optimizer = true
+optimizer_runs = 200
+via_ir = true
+bytecode_hash = "none"
+build_info = true
+extra_output = ["storageLayout"]
+
+[profile.ci]
+fuzz.runs = 1024
+verbosity = 3
+
+[fmt]
+line_length = 100
+tab_width = 4
+bracket_spacing = true
+int_types = "long"
+quote_style = "double"
+number_underscore = "thousands"
+wrap_comments = false
+
+[lint]
+# The implementation intentionally uses ledger time for protocol-defined feedback deadlines.
+exclude_lints = ["block-timestamp"]

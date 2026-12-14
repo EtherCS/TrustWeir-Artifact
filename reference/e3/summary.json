@@ -1,0 +1,13 @@
+{
+  "cut_bound_held": true,
+  "elapsed_seconds": 1.2407671440159902,
+  "maximum_bound_utilization": 1.0,
+  "maximum_sybil_identities": 10000,
+  "measurements": 45,
+  "note": "Synthetic and observed-topology variants add capacity only inside the adversarial region. The observed variant selects regions from the Ethereum-derived graph, records the honest-to-adversarial cut, and appends Sybil nodes without adding honest-to-Sybil edges. Count/volume baselines grant one cut-sized allocation per Sybil identity.",
+  "observed_cut_bound_held": true,
+  "observed_cut_unchanged": true,
+  "observed_measurements": 25,
+  "synthetic_cut_bound_held": true,
+  "synthetic_measurements": 20
+}
